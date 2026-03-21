@@ -11,7 +11,7 @@ import Media from './core/components/Media';
 import Raw from './core/components/Raw';
 import { ErrorBoundary } from "react-error-boundary";
 import useCitationsData from './core/hooks/useCitationsData';
-import Latex from '@ant-design/x-markdown/plugins/Latex';
+import Latex from './core/plugins/Latex';
 import { citationsExtension } from './core/plugins/citations';
 import { CursorComponent, cursorExtension } from './core/plugins/cursor';
 import markedFootnote from 'marked-footnote'

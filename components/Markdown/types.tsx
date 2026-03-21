@@ -1,5 +1,28 @@
-import { XMarkdownProps } from '@ant-design/x-markdown';
+// @ts-nocheck
+import type { MarkedExtension } from 'marked';
+import type { Config as DOMPurifyConfig } from 'dompurify';
+import type React from 'react';
 
+// Local replacement for XMarkdownProps — previously from @ant-design/x-markdown
+export interface XMarkdownProps {
+  content?: string;
+  children?: string;
+  config?: MarkedExtension;
+  components?: {
+    [tagName: string]: React.ComponentType<any> | keyof JSX.IntrinsicElements;
+  };
+  dompurifyConfig?: DOMPurifyConfig;
+  openLinksInNewTab?: boolean;
+  streaming?: {
+    hasNextChunk?: boolean;
+    enableAnimation?: boolean;
+  };
+  className?: string;
+  rootClassName?: string;
+  style?: React.CSSProperties;
+  paragraphTag?: keyof JSX.IntrinsicElements;
+  prefixCls?: string;
+}
 
 export interface MarkdownProps {
   /**

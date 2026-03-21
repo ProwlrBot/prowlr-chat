@@ -19,9 +19,9 @@
   ],
   "dependencies": {
     "@agentscope-ai/icons": "^1.0.32",
-    "@ant-design/x": "^2.1.3",
-    "@ant-design/x-markdown": "^2.1.1",
     "@prowlrbot/design": "github:ProwlrBot/prowlr-design#073fc64",
+    "html-react-parser": "^5.2.17",
+    "katex": "^0.16.40",
     "ahooks": "^3.8.4",
     "classnames": "^2.5.1",
     "commander": "^12.1.0",
