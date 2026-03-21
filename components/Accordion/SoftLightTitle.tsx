@@ -1,9 +1,9 @@
 import { useProviderContext } from '@agentscope-ai/chat';
-import { theme as AntdTheme } from 'antd'
+// theme detection via provider context
 
 export default function (props: { children }) {
   const { theme, getPrefixCls } = useProviderContext();
-  const isDarkMode = theme?.algorithm === AntdTheme.darkAlgorithm;
+  const isDarkMode = theme?.algorithm === 'dark';
   const prefixCls = getPrefixCls('accordion-soft-light-title');
 
   return <div

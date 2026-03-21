@@ -1,6 +1,6 @@
 import React, { useEffect } from 'react';
-import { Form, Input, ColorPicker, Flex, Splitter, Divider, InputNumber, Select } from 'antd';
-import { createStyles } from 'antd-style';
+import { Form, Input, ColorPicker, Flex, Divider, InputNumber, Select } from '../../../Util/primitives';
+import { createStyles } from '../../../Util/style';
 import { Button, IconButton, Switch } from '@agentscope-ai/design'
 import { SparkDeleteLine, SparkPlusLine } from '@agentscope-ai/icons';
 import FormItem from './FormItem';

@@ -1,6 +1,9 @@
-import { createStyles } from 'antd-style';
+import { createStyles } from '../../../Util/style';
 import { Sun, Cloud, CloudRain } from 'lucide-react';
-import { Card, Typography } from 'antd';
+import { Typography } from '../../../Util/primitives';
+const Card: React.FC<{ className?: string; bordered?: boolean; children?: React.ReactNode }> = ({ className, children }) => (
+  <div className={className}>{children}</div>
+);
 import dayjs from 'dayjs';
 
 interface IWeatherData {

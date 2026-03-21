@@ -1,4 +1,4 @@
-import { createGlobalStyle } from 'antd-style';
+import { createGlobalStyle } from '../Util/style';
 
 export default createGlobalStyle`
 .${(p) => p.theme.prefixCls}-assets-preview {

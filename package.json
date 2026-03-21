@@ -20,16 +20,10 @@
   ],
   "dependencies": {
     "@agentscope-ai/icons": "^1.0.32",
-    "@agentscope-ai/icons-override-antd": "^6.0.0",
-    "@agentscope-ai/icons-svg-override-antd": "^4.4.2",
     "@agentscope-ai/design": "^1.0.23",
-    "@ant-design/cssinjs-utils": "^1.1.3",
-    "@ant-design/graphs": "^2.1.1",
-    "@ant-design/icons": "^5.0.1",
     "@ant-design/x": "^2.1.3",
     "@ant-design/x-markdown": "^2.1.1",
     "ahooks": "^3.8.4",
-    "antd-style": "^3.7.1",
     "classnames": "^2.5.1",
     "commander": "^12.1.0",
     "copy-to-clipboard": "^3.3.3",
@@ -52,8 +46,6 @@
     "zustand": "^5.0.3"
   },
   "peerDependencies": {
-    "@ant-design/icons": "^5.0.1",
-    "antd": "^5.18.0",
     "react": ">=16.9.0",
     "react-dom": ">=16.9.0"
   },

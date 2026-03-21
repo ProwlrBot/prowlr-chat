@@ -1,4 +1,4 @@
-import { Avatar as AAvatar } from 'antd';
+import { Avatar as AAvatar } from '../Util/primitives';
 import classnames from 'classnames';
 import React from 'react';
 import { BubbleProps } from './interface';

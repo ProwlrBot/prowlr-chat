@@ -1,7 +1,6 @@
-import { createGlobalStyle } from 'antd-style';
+import { createGlobalStyle } from '../../Util/style';
 import { useProviderContext } from '@agentscope-ai/chat';
-import { Space, Image as AntdImage, ConfigProvider } from 'antd';
-import { Locale } from 'antd/es/locale';
+import { Space, Image as AntdImage } from '../../Util/primitives';
 
 const Style = createGlobalStyle`
 .${p => p.theme.prefixCls}-bubble-image {
@@ -38,16 +37,9 @@ function Image(image) {
 
 }
 export default function Files(props) {
-  return <ConfigProvider
-    locale={{
-      Image: { preview: '' }
-    } as Locale}
-  >
-
-    <Space>
-      {props.data.map((image, index) =>
-        <Image key={index} url={image.url} />
-      )}
-    </Space>
-  </ConfigProvider>
+  return <Space>
+    {props.data.map((image, index) =>
+      <Image key={index} url={image.url} />
+    )}
+  </Space>
 }

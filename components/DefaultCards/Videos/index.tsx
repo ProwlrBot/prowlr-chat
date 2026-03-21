@@ -1,6 +1,6 @@
-import { Space } from "antd";
+import { Space } from '../../Util/primitives';
 import { Video } from '@agentscope-ai/design';
-import { createGlobalStyle } from "antd-style";
+import { createGlobalStyle } from "../../Util/style";
 import { useProviderContext } from '@agentscope-ai/chat';
 
 interface VideosProps {

@@ -1,6 +1,6 @@
 import { Accordion } from '@agentscope-ai/chat';
 import { useProviderContext } from '@agentscope-ai/chat';
-import { theme as AntdTheme } from 'antd'
+// theme detection via provider context
 import cls from 'classnames';
 
 

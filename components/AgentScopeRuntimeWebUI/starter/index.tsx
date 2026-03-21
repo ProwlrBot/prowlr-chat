@@ -1,11 +1,12 @@
 import { AgentScopeRuntimeWebUI, IAgentScopeRuntimeWebUIRef, ChatInput } from '@agentscope-ai/chat';
+import { Flex } from '../../Util/primitives';
 import OptionsPanel from './OptionsPanel';
 import { useMemo, useRef, useState } from 'react';
 import sessionApi from './sessionApi';
 import defaultConfig from './OptionsPanel/defaultConfig';
 import { useLocalStorageState } from 'ahooks';
 import Weather from './Weather';
-import { Flex } from 'antd';
+
 import MessageImport from './MessageImport';
 
 

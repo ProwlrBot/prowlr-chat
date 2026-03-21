@@ -1,4 +1,4 @@
-import type { MenuProps } from 'antd';
+// MenuProps type removed — not needed
 import classnames from 'classnames';
 import React, { useRef } from 'react';
 

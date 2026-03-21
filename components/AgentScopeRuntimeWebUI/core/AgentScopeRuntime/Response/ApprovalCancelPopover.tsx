@@ -1,7 +1,8 @@
 import { Button, Input, Popover } from '@agentscope-ai/design';
-import { Flex } from 'antd';
+import { Flex } from '../../../../Util/primitives';
+
 import { useState } from 'react';
-import { createStyles } from 'antd-style';
+import { createStyles } from '../../../../Util/style';
 import { useTranslation } from '../../Context/ChatAnywhereI18nContext';
 
 const useStyles = createStyles(({ css, token }) => ({

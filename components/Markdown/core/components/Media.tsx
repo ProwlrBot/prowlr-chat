@@ -1,7 +1,6 @@
 import React, { useState } from "react";
-import { ConfigProvider, Modal, Image as ImageViewer } from 'antd';
+import { Modal, Image as ImageViewer } from '../../../Util/primitives';
 import { useProviderContext } from "@agentscope-ai/chat";
-import { Locale } from "antd/es/locale";
 import { SparkFalseLine, SparkPlayCircleFill } from "@agentscope-ai/icons";
 
 export default function (props) {
@@ -30,11 +29,7 @@ export default function (props) {
 }
 
 function Image(props) {
-  return <ConfigProvider
-    locale={{
-      Image: { preview: '' }
-    } as Locale}
-  ><ImageViewer src={props.src} {...props} /></ConfigProvider>
+  return <ImageViewer src={props.src} {...props} />
 }
 
 function Video(props) {

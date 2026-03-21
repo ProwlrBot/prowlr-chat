@@ -1,4 +1,4 @@
-import { type GetProp, GetRef, Upload, type UploadProps } from 'antd';
+import Upload, { type UploadProps, type GetProp, type GetRef, type UploadFile } from '../Util/Upload';
 import classnames from 'classnames';
 import React from 'react';
 import { useProviderContext } from '@agentscope-ai/chat';

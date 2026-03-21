@@ -1,5 +1,5 @@
-import { CloseOutlined } from '@ant-design/icons';
-import { Button } from 'antd';
+
+import { Button } from '../Util/primitives';
 import classNames from 'classnames';
 import CSSMotion, { type MotionEventHandler } from 'rc-motion';
 import * as React from 'react';
@@ -144,7 +144,7 @@ export default function SenderHeader(props: SenderHeaderProps) {
                   <div className={`${headerCls}-close`}>
                     <Button
                       type="text"
-                      icon={<CloseOutlined />}
+                      icon={<span style={{ fontSize: 12 }}>✕</span>}
                       size="small"
                       onClick={() => {
                         onOpenChange?.(!open);

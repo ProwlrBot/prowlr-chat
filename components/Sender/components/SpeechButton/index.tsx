@@ -1,4 +1,4 @@
-import type { ButtonProps } from 'antd';
+import type { ButtonProps } from '../../../Util/primitives';
 import * as React from 'react';
 import ActionButton, { ActionButtonContext } from '../ActionButton';
 import { SparkMicLine, SparkMicOffLine, SparkMicOnLine } from '@agentscope-ai/icons';

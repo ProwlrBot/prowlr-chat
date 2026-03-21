@@ -1,4 +1,4 @@
-import { createGlobalStyle } from 'antd-style';
+import { createGlobalStyle } from '../Util/style';
 import { useProviderContext } from '@agentscope-ai/chat';
 import { SparkErrorCircleFill, SparkStopCircleLine } from '@agentscope-ai/icons';
 

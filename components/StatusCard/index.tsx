@@ -2,7 +2,7 @@ import { SparkCheckCircleFill, SparkCheckCircleLine, SparkErrorCircleFill, Spark
 import { useProviderContext } from '../Provider';
 import Style from './style';
 import classNames from 'classnames';
-import { ButtonProps } from 'antd';
+import type { ButtonProps } from '../Util/primitives';
 import { Button } from '@agentscope-ai/design';
 
 export interface IStatusCardProps {

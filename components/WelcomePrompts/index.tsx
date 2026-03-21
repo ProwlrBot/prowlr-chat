@@ -1,5 +1,5 @@
 import React from 'react';
-import { Avatar } from 'antd';
+import { Avatar } from '../Util/primitives';
 import { useProviderContext } from '@agentscope-ai/chat';
 import { SparkRightArrowLine } from '@agentscope-ai/icons';
 import Style from './style';

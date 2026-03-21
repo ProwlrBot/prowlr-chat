@@ -1,5 +1,5 @@
 import React from 'react';
-import { UploadFile } from 'antd';
+import type { UploadFile } from '../../Util/Upload';
 import { TMessage, TSession, IChatAnywhereConfig } from './types';
 import { useGetState } from 'ahooks';
 import { useSessionList } from './useSessionList';

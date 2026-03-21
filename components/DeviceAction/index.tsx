@@ -1,7 +1,6 @@
 
 import { OperateCard, useProviderContext } from '@agentscope-ai/chat';
-import { ConfigProvider, Image } from 'antd';
-import { Locale } from 'antd/es/locale';
+import { Image } from '../Util/primitives';
 import actionMap from './actionMap';
 
 export interface IDeviceActionProps {
@@ -60,14 +59,7 @@ export default function (props: IDeviceActionProps) {
         </div>
 
         <div className={`${prefixCls}-device-action-image`} >
-          <ConfigProvider
-            locale={{
-              Image: { preview: '' }
-            } as Locale}
-          >
-            <Image src={props.image} alt={props.description} width={'100%'} height={'100%'} />
-
-          </ConfigProvider>
+          <Image src={props.image} alt={props.description} width={'100%'} height={'100%'} />
         </div>
       </div>,
     }} />

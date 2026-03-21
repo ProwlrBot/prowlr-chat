@@ -1,4 +1,6 @@
-import { Flex, GetRef, Typography, Upload, type UploadProps } from 'antd';
+import Upload, { type UploadProps } from '../Util/Upload';
+import { Flex, Typography } from '../Util/primitives';
+type GetRef<T> = T extends React.ForwardRefExoticComponent<infer P> ? P extends React.RefAttributes<infer R> ? R : never : never;
 import classNames from 'classnames';
 import React from 'react';
 import { AttachmentContext } from './context';

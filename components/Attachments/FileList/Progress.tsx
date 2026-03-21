@@ -1,4 +1,4 @@
-import { Progress as AntdProgress, theme } from 'antd';
+import { Progress as PBProgress } from '../../Util/primitives';
 
 export interface ProgressProps {
   /**
@@ -15,10 +15,9 @@ export interface ProgressProps {
 
 export default function Progress(props: ProgressProps) {
   const { percent } = props;
-  const { token } = theme.useToken();
-
+  
   return (
-    <AntdProgress
+    <PBProgress
       type="circle"
       percent={percent}
       size={40}

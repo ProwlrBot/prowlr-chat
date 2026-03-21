@@ -1,10 +1,13 @@
 import React, { forwardRef, useEffect, useImperativeHandle, useMemo, useRef, useState } from 'react'
-import { Flex, Popover, UploadFile, Upload as AntdUpload  } from 'antd';
+import Upload from '../../Util/Upload';
+import type { UploadFile } from '../../Util/Upload';
+const AntdUpload = Upload;
 import { useProviderContext, ChatInput, uuid, Sender, Attachments } from '@agentscope-ai/chat';
 import cls from 'classnames';
 import { useChatAnywhere } from '../hooks/ChatAnywhereProvider';
 import { useInput } from '../hooks/useInput';
-import { GetProp, Space, Upload } from 'antd';
+import { Space } from '../../Util/primitives';
+type GetProp<T, K extends keyof T> = NonNullable<T[K]>;
 import Style from './style';
 import { IconButton, Button } from '@agentscope-ai/design';
 import { AIGC } from '@agentscope-ai/chat';

@@ -1,8 +1,9 @@
 import React, { useMemo, useRef, useState } from "react";
 import { IconButton, Popover } from "@agentscope-ai/design";
-import { PlusOutlined } from "@ant-design/icons";
+
 import { useProviderContext } from "@agentscope-ai/chat";
-import { Flex, Upload } from "antd";
+import Upload from '../../Util/Upload';
+import { Flex } from '../../Util/primitives';
 
 export default function UploadPopover({
   uploadPropsList
@@ -55,7 +56,7 @@ export default function UploadPopover({
           {popoverNodes}
         </Flex>} trigger="click" styles={{ body: { padding: 4 } }}>
         <IconButton
-          icon={<PlusOutlined />}
+          icon={<span style={{ fontSize: 14 }}>+</span>}
           bordered={false}
         />
       </Popover>

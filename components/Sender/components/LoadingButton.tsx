@@ -1,4 +1,4 @@
-import type { ButtonProps } from 'antd';
+import type { ButtonProps } from '../../Util/primitives';
 import classNames from 'classnames';
 import * as React from 'react';
 import StopLoadingIcon from '../StopLoading';

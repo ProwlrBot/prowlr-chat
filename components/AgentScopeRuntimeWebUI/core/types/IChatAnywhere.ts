@@ -1,4 +1,4 @@
-import { UploadProps } from 'antd';
+import type { UploadProps } from '../../../Util/Upload';
 import {
   IAgentScopeRuntimeMessage,
   IAgentScopeRuntimeResponse,

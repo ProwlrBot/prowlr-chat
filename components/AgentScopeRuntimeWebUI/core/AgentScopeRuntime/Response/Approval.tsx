@@ -1,8 +1,9 @@
 import { StatusCard } from '@agentscope-ai/chat';
+import { Flex } from '../../../../Util/primitives';
 import { Button, Popover } from '@agentscope-ai/design';
-import { Flex } from 'antd';
+
 import { useCallback, useEffect, useMemo, useState } from 'react';
-import { createStyles } from 'antd-style'
+import { createStyles } from '../../../../Util/style'
 import ApprovalCancelPopover from './ApprovalCancelPopover';
 import { AgentScopeRuntimeContentType, AgentScopeRuntimeMessageRole, AgentScopeRuntimeMessageType, IAgentScopeRuntimeMessage, IDataContent } from '../types';
 import { useChatAnywhereInput } from '../../Context/ChatAnywhereInputContext';

@@ -8,7 +8,7 @@ import React, { useCallback, useEffect, useRef, useState } from 'react';
 import cls from 'classnames';
 import { useInViewport, useMount, usePrevious } from 'ahooks';
 import { usePaginationItems } from './hooks/usePaginationItemsData';
-import { Spin } from 'antd';
+import { Spin } from '../Util/primitives';
 
 export interface BubbleListRef {
   /**

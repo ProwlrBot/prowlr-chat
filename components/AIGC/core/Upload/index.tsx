@@ -2,8 +2,8 @@ import React from 'react';
 import cls from 'classnames';
 import { useProviderContext } from '@agentscope-ai/chat';
 import { SparkPlusLine } from '@agentscope-ai/icons';
-import { Upload } from 'antd';
-import type { DraggerProps } from 'antd/es/upload';
+import Upload from '../../../Util/Upload';
+type DraggerProps = any;
 import Style from './style';
 import { IChatAnywhereConfigOnUpload } from '@agentscope-ai/chat/ChatAnywhere/hooks/types';
 
@@ -12,7 +12,7 @@ type MediaUploadProps = Omit<DraggerProps, keyof IChatAnywhereConfigOnUpload> &
     className?: string;
   };
 
-const { Dragger } = Upload;
+const Dragger = Upload.Dragger;
 
 const MediaUpload: React.FC<MediaUploadProps> = (props) => {
   const { className, icon, ...restProps } = props;

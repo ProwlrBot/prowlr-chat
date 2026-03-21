@@ -1,4 +1,4 @@
-import { createGlobalStyle } from 'antd-style';
+import { createGlobalStyle } from '../../Util/style';
 
 const IndexStyle = createGlobalStyle`
 .${(p) => p.theme.prefixCls}-sender {

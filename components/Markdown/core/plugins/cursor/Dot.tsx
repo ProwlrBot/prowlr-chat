@@ -1,5 +1,5 @@
 import { useProviderContext } from '@agentscope-ai/chat';
-import { createGlobalStyle } from 'antd-style';
+import { createGlobalStyle } from '../../../../Util/style';
 import classNames from 'classnames';
 
 const Style = createGlobalStyle`

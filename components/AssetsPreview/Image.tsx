@@ -1,7 +1,6 @@
 import { useProviderContext } from "..";
 import { IImage } from "./types";
-import { Image, ConfigProvider } from 'antd';
-import { Locale } from "antd/es/locale";
+import { Image } from '../Util/primitives';
 
 
 export default function (props: IImage) {
@@ -11,11 +10,7 @@ export default function (props: IImage) {
   return <div className={prefixCls} style={{
     aspectRatio: `${width}/${height}`,
   }}>
-    <ConfigProvider
-      locale={{
-        Image: { preview: '' }
-      } as Locale}
-    ><Image src={src} width={"100%"} height={"100%"} /></ConfigProvider>
+    <Image src={src} width={"100%"} height={"100%"} />
   </div>;
 }
 

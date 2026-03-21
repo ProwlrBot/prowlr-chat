@@ -5,7 +5,7 @@ import { Attachments, Sender, useProviderContext } from '@agentscope-ai/chat';
 import { SendHeaderContext } from '@agentscope-ai/chat/Sender/SenderHeader';
 import MediaUpload from '../Upload';
 import MediaInfo from '../Info';
-import { GetProp } from 'antd';
+type GetProp<T, K extends keyof T> = NonNullable<T[K]>;
 import Style from './style';
 
 type AttachedFiles = GetProp<typeof Attachments, 'items'>;

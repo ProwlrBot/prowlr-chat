@@ -1,4 +1,4 @@
-import type { AvatarProps } from 'antd';
+import type { AvatarProps } from '../Util/primitives';
 import type { AnyObject } from '../Util/type';
 
 type SemanticType = 'avatar' | 'content' | 'header' | 'footer';

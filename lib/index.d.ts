@@ -1,4 +1,4 @@
-export { ConfigProvider } from 'antd';
+export { ConfigProvider } from '../components/Util/primitives';
 export { default as version } from './Version';
 export { CustomCardsContext, CustomCardsProvider, default as SparkChatProvider, useCustomCardsContext, useGlobalContext, useProviderContext, } from './Provider';
 export { default as Stream } from './Stream';

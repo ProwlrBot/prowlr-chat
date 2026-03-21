@@ -1,11 +1,11 @@
 import { Image } from '@agentscope-ai/design';
 import { useAsyncEffect } from 'ahooks';
-import { theme as AntdTheme } from 'antd';
+// theme detection via provider context
 import { kebabCase } from 'lodash';
 import { MermaidConfig, Mermaid as MermaidInstance } from 'mermaid';
 import React, { useEffect, useId, useMemo, useState } from 'react';
 import { useProviderContext } from '@agentscope-ai/chat';
-import { createGlobalStyle } from 'antd-style';
+import { createGlobalStyle } from '../Util/style';
 
 const Style = createGlobalStyle`
 .${p => p.theme.prefixCls}-mermaid {
@@ -49,7 +49,7 @@ export default function Mermaid(props: IMermaidProps) {
 
   const mermaidConfig: MermaidConfig = useMemo(
     () => ({
-      theme: theme?.algorithm === AntdTheme.darkAlgorithm ? 'dark' : 'default',
+      theme: theme?.algorithm === 'dark' ? 'dark' : 'default',
       securityLevel: 'loose',
 
       startOnLoad: false,

@@ -1,5 +1,6 @@
-import { LeftOutlined, RightOutlined } from '@ant-design/icons';
-import { Button, type UploadProps } from 'antd';
+
+import { Button } from '../../Util/primitives';
+import type { UploadProps } from '../../Util/Upload';
 import classnames from 'classnames';
 import { CSSMotionList } from 'rc-motion';
 import React from 'react';
@@ -184,14 +185,14 @@ export default function FileList(props: FileListProps) {
             size="small"
             shape="circle"
             className={`${listCls}-prev-btn`}
-            icon={<LeftOutlined />}
+            icon={<span>‹</span>}
             onClick={onScrollLeft}
           />
           <Button
             size="small"
             shape="circle"
             className={`${listCls}-next-btn`}
-            icon={<RightOutlined />}
+            icon={<span>›</span>}
             onClick={onScrollRight}
           />
         </>

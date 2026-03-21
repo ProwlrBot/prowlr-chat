@@ -1,5 +1,5 @@
 import React, { useMemo } from 'react';
-import { createGlobalStyle } from 'antd-style';
+import { createGlobalStyle } from '../Util/style';
 import { useProviderContext } from '@agentscope-ai/chat';
 export interface IWelcomeProps {
   /**

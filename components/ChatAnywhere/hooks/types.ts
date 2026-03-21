@@ -1,4 +1,4 @@
-import { GetProp, Upload, UploadFile } from 'antd';
+import Upload, { type UploadFile, type GetProp } from '../../Util/Upload';
 import { ScrollToBottomOptions } from 'use-stick-to-bottom';
 import { IChatAnywhereContext } from './ChatAnywhereProvider';
 

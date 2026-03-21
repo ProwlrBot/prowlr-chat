@@ -1,6 +1,6 @@
 import classnames from 'classnames';
 import React, { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
-import type { DirectionType } from 'antd/es/config-provider';
+type DirectionType = 'ltr' | 'rtl';
 import pickAttrs from 'rc-util/lib/pickAttrs';
 import type { Conversation } from './interface';
 import { SparkMoreLine } from '@agentscope-ai/icons';

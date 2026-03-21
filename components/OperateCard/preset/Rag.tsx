@@ -1,8 +1,8 @@
 import { OperateCard, useProviderContext, Markdown } from '@agentscope-ai/chat';
 import { Empty, IconButton, Tag } from '@agentscope-ai/design';
 import { SparkBookLine, SparkDownLine, SparkUpLine, SparkWarningCircleFill } from '@agentscope-ai/icons';
-import { ConfigProvider, Flex, Image } from 'antd';
-import { Locale } from "antd/es/locale";
+import { Flex, Image } from '../../Util/primitives';
+
 import React from 'react';
 import { ReactNode, useState } from 'react';
 
@@ -59,21 +59,9 @@ export interface IRagProps {
 }
 
 function Images({ images }: { images: string[] }) {
-  const { getPrefixCls } = useProviderContext();
-
-  const prefixCls = getPrefixCls('operate-card');
-
-  return <ConfigProvider
-    locale={{
-      Image: { preview: '' }
-    } as Locale}
-  >
-    <Image.PreviewGroup>
-      {images.map((image, index) => <Image src={image} key={index} width={44} height={44} />)}
-    </Image.PreviewGroup>
-  </ConfigProvider>
-
-
+  return <Image.PreviewGroup>
+    {images.map((image, index) => <Image src={image} key={index} width={44} height={44} />)}
+  </Image.PreviewGroup>
 }
 
 function Item({ item }) {

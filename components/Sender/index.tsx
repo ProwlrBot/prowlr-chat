@@ -1,4 +1,4 @@
-import { Button, Flex, Input } from 'antd';
+import { Flex } from '../Util/primitives';
 import classnames from 'classnames';
 import { useMergedState } from 'rc-util';
 import pickAttrs from 'rc-util/lib/pickAttrs';
@@ -16,7 +16,9 @@ import SpeechButton from './components/SpeechButton';
 import Style from './style';
 import useSpeech, { type AllowSpeech } from './useSpeech';
 import ModeSelect from './ModeSelect';
-import type { InputRef as AntdInputRef, ButtonProps, GetProps } from 'antd';
+type AntdInputRef = { focus: () => void; blur: () => void };
+type ButtonProps = React.ButtonHTMLAttributes<HTMLButtonElement> & { type?: string; icon?: React.ReactNode; size?: string };
+type GetProps<T> = T extends React.ComponentType<infer P> ? P : never;
 import { SparkEnlargeLine, SparkShrinkLine } from '@agentscope-ai/icons';
 import { IconButton } from '@agentscope-ai/design';
 import BeforeUIContainer from './BeforeUIContainer';
@@ -327,7 +329,30 @@ const ForwardSender = React.forwardRef<SenderRef, SenderProps>((props, ref) => {
     triggerValueChange(`${innerValue} ${transcript}`);
   }, allowSpeech);
 
-  const InputTextArea = getComponent(components, ['input'], Input.TextArea);
+  const DefaultTextArea = React.forwardRef<HTMLTextAreaElement, any>((props, ref) => {
+    const { autoSize, variant, onPressEnter, ...rest } = props;
+    return <textarea
+      ref={ref}
+      style={{
+        width: '100%',
+        border: 'none',
+        outline: 'none',
+        resize: 'none',
+        background: 'transparent',
+        font: 'inherit',
+        color: 'inherit',
+        padding: 0,
+        ...(rest.style || {}),
+      }}
+      rows={autoSize?.minRows || 2}
+      onKeyDown={(e) => {
+        if (e.key === 'Enter') onPressEnter?.(e);
+        rest.onKeyDown?.(e);
+      }}
+      {...rest}
+    />;
+  });
+  const InputTextArea = getComponent(components, ['input'], DefaultTextArea);
 
   const domProps = pickAttrs(rest, {
     attr: true,

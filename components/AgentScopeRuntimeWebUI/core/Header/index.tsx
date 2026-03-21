@@ -3,7 +3,7 @@ import { InnerHeader, InnerList, InnerAdder } from '../Sessions';
 import { useProviderContext } from "@agentscope-ai/chat";
 import Style from './styles';
 import { useContext } from "react";
-import { Drawer } from 'antd';
+import { Drawer } from '../../../Util/primitives';
 import { ChatAnyWhereLayoutContext } from "../Context/ChatAnywhereLayoutContext";
 
 

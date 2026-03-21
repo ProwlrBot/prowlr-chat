@@ -1,6 +1,6 @@
 import { useProviderContext } from '@agentscope-ai/chat';
 import classNames from 'classnames';
-import { createGlobalStyle } from 'antd-style';
+import { createGlobalStyle } from '../../../../Util/style';
 
 const Style = createGlobalStyle`
 .markdown-cursor-underline {

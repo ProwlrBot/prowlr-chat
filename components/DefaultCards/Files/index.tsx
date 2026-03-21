@@ -1,7 +1,7 @@
-import { Space } from 'antd';
+import { Space } from '../../Util/primitives';
 import React from 'react';
 import { Attachments } from '@agentscope-ai/chat';
-import { createGlobalStyle } from 'antd-style';
+import { createGlobalStyle } from '../../Util/style';
 import { useProviderContext } from '@agentscope-ai/chat';
 import { SparkDownloadLine } from '@agentscope-ai/icons';
 

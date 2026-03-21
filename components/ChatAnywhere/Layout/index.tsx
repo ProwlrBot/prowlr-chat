@@ -1,7 +1,7 @@
 import React, { useContext, useEffect } from 'react';
 import classnames from 'classnames';
 import { useProviderContext } from '@agentscope-ai/chat';
-import { Drawer } from 'antd';
+import { Drawer } from '../../Util/primitives';
 import { useResponsive } from 'ahooks';
 import { useChatAnywhere } from '../hooks/ChatAnywhereProvider';
 import Style from './style';

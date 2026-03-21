@@ -1,5 +1,6 @@
-import { Typography } from 'antd';
-import type { ConfigProviderProps, GetProp } from 'antd';
+import { Typography } from '../Util/primitives';
+type GetProp<T, K extends keyof T> = NonNullable<T[K]>;
+type ConfigProviderProps = { prefixCls?: string };
 import classnames from 'classnames';
 import React from 'react';
 

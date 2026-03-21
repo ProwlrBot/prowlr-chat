@@ -1,10 +1,10 @@
-import { ClearOutlined } from '@ant-design/icons';
-import type { ButtonProps } from 'antd';
+
+import type { ButtonProps } from '../../Util/primitives';
 import * as React from 'react';
 import ActionButton from './ActionButton';
 
 function ClearButton(props: ButtonProps, ref: React.Ref<HTMLButtonElement>) {
-  return <ActionButton icon={<ClearOutlined />} {...props} action="onClear" ref={ref} />;
+  return <ActionButton icon={<span style={{ fontSize: 14 }}>✖</span>} {...props} action="onClear" ref={ref} />;
 }
 
 export default React.forwardRef(ClearButton);
