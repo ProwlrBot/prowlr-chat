@@ -523,7 +523,7 @@ export const Typography = {
   ),
   Title: React.forwardRef<HTMLHeadingElement, React.HTMLAttributes<HTMLHeadingElement> & { level?: 1 | 2 | 3 | 4 | 5 }>(
     ({ level = 3, ...rest }, ref) => {
-      const Tag = `h${level}` as keyof JSX.IntrinsicElements;
+      const Tag = `h${level}` as React.ElementType;
       return <Tag ref={ref as any} {...rest} />;
     },
   ),
