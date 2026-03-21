@@ -2,7 +2,7 @@ import { IAudio } from "./types";
 import { useProviderContext } from "..";
 import { SparkMuteLine, SparkPauseFill, SparkPlayFill, SparkVolumeLine } from "@agentscope-ai/icons";
 import { useCallback, useRef, useState, useEffect } from "react";
-import { IconButton } from "@agentscope-ai/design";
+import { IconButton } from "@prowlrbot/design";
 
 export default function Audio(props: IAudio) {
   const prefixCls = useProviderContext().getPrefixCls("assets-preview-audio");

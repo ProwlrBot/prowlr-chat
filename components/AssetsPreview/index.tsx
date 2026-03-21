@@ -7,7 +7,7 @@ import Video from './Video';
 import Audio from './Audio';
 import { useCallback, useDeferredValue, useEffect, useRef, useState } from 'react';
 import { SparkLeftLine, SparkRightLine } from '@agentscope-ai/icons';
-import { IconButton } from '@agentscope-ai/design';
+import { IconButton } from '@prowlrbot/design';
 import { useUpdate, useSize } from 'ahooks';
 
 export interface IAssetsPreviewProps {

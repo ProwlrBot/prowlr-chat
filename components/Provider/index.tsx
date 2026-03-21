@@ -1,4 +1,4 @@
-import { ConfigProvider } from "@agentscope-ai/design";
+import { ConfigProvider } from "@prowlrbot/design";
 import React from "react";
 import { CustomCardsProvider, CustomCardsContext, useCustomCardsContext } from './CustomCardsProvider';
 import { GlobalProvider, GlobalContext, useGlobalContext } from './GlobalProvider';

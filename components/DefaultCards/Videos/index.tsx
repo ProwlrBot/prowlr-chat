@@ -1,5 +1,5 @@
 import { Space } from '../../Util/primitives';
-import { Video } from '@agentscope-ai/design';
+import { Video } from '@prowlrbot/design';
 import { createGlobalStyle } from "../../Util/style";
 import { useProviderContext } from '@agentscope-ai/chat';
 

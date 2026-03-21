@@ -1,6 +1,6 @@
 import { StatusCard } from '@agentscope-ai/chat';
 import { Flex } from '../../../../Util/primitives';
-import { Button, Popover } from '@agentscope-ai/design';
+import { Button, Popover } from '@prowlrbot/design';
 
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { createStyles } from '../../../../Util/style'

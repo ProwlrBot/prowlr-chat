@@ -4,7 +4,7 @@ import { isMobileHook } from "../Layout";
 import { useChatAnywhere } from "../hooks/ChatAnywhereProvider";
 import { useSessionList } from "../hooks/useSessionList";
 import Style from './style';
-import { IconButton } from "@agentscope-ai/design";
+import { IconButton } from "@prowlrbot/design";
 import { SparkOperateLeftLine, SparkOperateRightLine } from "@agentscope-ai/icons";
 
 export default function () {

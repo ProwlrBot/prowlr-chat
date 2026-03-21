@@ -3,7 +3,7 @@ import { useProviderContext } from '../Provider';
 import Style from './style';
 import classNames from 'classnames';
 import { SparkDownLine, SparkUpLine } from '@agentscope-ai/icons';
-import { IconButton } from '@agentscope-ai/design';
+import { IconButton } from '@prowlrbot/design';
 
 
 export interface IOperateCardProps {

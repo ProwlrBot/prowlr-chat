@@ -1,6 +1,6 @@
 import { Accordion } from '@agentscope-ai/chat';
 import { Flex } from 'antd'
-import { CodeBlock } from '@agentscope-ai/design';
+import { CodeBlock } from '@prowlrbot/design';
 import { SparkCheckCircleLine, SparkTimeLine, SparkTimestampLine } from '@agentscope-ai/icons';
 
 const input = JSON.stringify({

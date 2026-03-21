@@ -1,4 +1,4 @@
-import { Button, Input, Popover } from '@agentscope-ai/design';
+import { Button, Input, Popover } from '@prowlrbot/design';
 import { Flex } from '../../../../Util/primitives';
 
 import { useState } from 'react';

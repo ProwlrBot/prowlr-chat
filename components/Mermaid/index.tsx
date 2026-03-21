@@ -1,4 +1,4 @@
-import { Image } from '@agentscope-ai/design';
+import { Image } from '@prowlrbot/design';
 import { useAsyncEffect } from 'ahooks';
 // theme detection via provider context
 import { kebabCase } from 'lodash';

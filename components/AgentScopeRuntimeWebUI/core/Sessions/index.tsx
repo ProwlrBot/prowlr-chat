@@ -1,6 +1,6 @@
 import { useContextSelector } from "use-context-selector";
 import { ChatAnywhereSessionsContext, useChatAnywhereSessions } from "../Context/ChatAnywhereSessionsContext";
-import { Button, IconButton } from "@agentscope-ai/design";
+import { Button, IconButton } from "@prowlrbot/design";
 import { ChatAnywhereInputContext } from "../Context/ChatAnywhereInputContext";
 import { useProviderContext } from "@agentscope-ai/chat";
 import { useChatAnywhereOptions } from "../Context/ChatAnywhereOptionsContext";

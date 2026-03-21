@@ -2,7 +2,7 @@ import React, { useContext, useEffect, useMemo } from 'react';
 import { Conversations } from '@agentscope-ai/chat';
 import cls from 'classnames';
 import { useProviderContext } from '@agentscope-ai/chat';
-import { Button, IconButton } from '@agentscope-ai/design';
+import { Button, IconButton } from '@prowlrbot/design';
 import { useChatAnywhere } from '../hooks/ChatAnywhereProvider';
 import { useSessionList } from '../hooks/useSessionList';
 import { useMessages } from '../hooks/useMessages';

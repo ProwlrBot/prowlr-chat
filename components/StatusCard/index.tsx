@@ -3,7 +3,7 @@ import { useProviderContext } from '../Provider';
 import Style from './style';
 import classNames from 'classnames';
 import type { ButtonProps } from '../Util/primitives';
-import { Button } from '@agentscope-ai/design';
+import { Button } from '@prowlrbot/design';
 
 export interface IStatusCardProps {
   /**

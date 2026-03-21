@@ -3,7 +3,7 @@ import { useProviderContext } from "..";
 import { useRef, useState, useCallback } from "react";
 import { SparkEnlargeLine, SparkPauseFill, SparkPlayFill } from "@agentscope-ai/icons";
 import cls from "classnames";
-import { IconButton } from "@agentscope-ai/design";
+import { IconButton } from "@prowlrbot/design";
 
 export default function Video(props: IVideo) {
   const prefixCls = useProviderContext().getPrefixCls('assets-preview-video');

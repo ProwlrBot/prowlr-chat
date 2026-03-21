@@ -9,7 +9,7 @@ import { useInput } from '../hooks/useInput';
 import { Space } from '../../Util/primitives';
 type GetProp<T, K extends keyof T> = NonNullable<T[K]>;
 import Style from './style';
-import { IconButton, Button } from '@agentscope-ai/design';
+import { IconButton, Button } from '@prowlrbot/design';
 import { AIGC } from '@agentscope-ai/chat';
 import UploadPopover from './UploadPopover';
 

@@ -1,6 +1,6 @@
 import { Markdown } from '@agentscope-ai/chat';
 import { SparkEditLine } from '@agentscope-ai/icons';
-import { IconButton, Input, Modal } from '@agentscope-ai/design';
+import { IconButton, Input, Modal } from '@prowlrbot/design';
 import { useState } from 'react';
 
 

@@ -1,5 +1,5 @@
 import { SparkFileCodeLine, SparkSettingLine } from "@agentscope-ai/icons";
-import { IconButton, Drawer } from "@agentscope-ai/design";
+import { IconButton, Drawer } from "@prowlrbot/design";
 import { useState } from "react";
 import OptionsEditor from "./OptionsEditor";
 import { Flex } from '../../../Util/primitives';

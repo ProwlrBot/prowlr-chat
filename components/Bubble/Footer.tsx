@@ -1,6 +1,6 @@
 import React, { ReactElement } from 'react';
 import { useProviderContext } from '@agentscope-ai/chat';
-import { IconButton } from '@agentscope-ai/design';
+import { IconButton } from '@prowlrbot/design';
 import Style from './style/footer';
 
 export default function Footer(props: {

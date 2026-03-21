@@ -4,7 +4,7 @@ type DirectionType = 'ltr' | 'rtl';
 import pickAttrs from 'rc-util/lib/pickAttrs';
 import type { Conversation } from './interface';
 import { SparkMoreLine } from '@agentscope-ai/icons';
-import { Button, Checkbox, IconButton, Popover } from '@agentscope-ai/design';
+import { Button, Checkbox, IconButton, Popover } from '@prowlrbot/design';
 import { useInViewport } from 'ahooks';
 
 export interface ConversationsItemProps

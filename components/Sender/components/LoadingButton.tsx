@@ -3,7 +3,7 @@ import classNames from 'classnames';
 import * as React from 'react';
 import StopLoadingIcon from '../StopLoading';
 import ActionButton, { ActionButtonContext } from './ActionButton';
-import { Tooltip } from '@agentscope-ai/design';
+import { Tooltip } from '@prowlrbot/design';
 
 function LoadingButton(props: ButtonProps & { loading?: boolean | string }, ref: React.Ref<HTMLButtonElement>) {
   const { prefixCls } = React.useContext(ActionButtonContext);

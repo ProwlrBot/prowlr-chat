@@ -20,7 +20,7 @@ type AntdInputRef = { focus: () => void; blur: () => void };
 type ButtonProps = React.ButtonHTMLAttributes<HTMLButtonElement> & { type?: string; icon?: React.ReactNode; size?: string };
 type GetProps<T> = T extends React.ComponentType<infer P> ? P : never;
 import { SparkEnlargeLine, SparkShrinkLine } from '@agentscope-ai/icons';
-import { IconButton } from '@agentscope-ai/design';
+import { IconButton } from '@prowlrbot/design';
 import BeforeUIContainer from './BeforeUIContainer';
 
 

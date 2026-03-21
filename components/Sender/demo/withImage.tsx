@@ -1,7 +1,7 @@
 import React from 'react';
 import { Attachments, ChatInput } from '@agentscope-ai/chat';
 import { Button, GetProp, Upload } from 'antd';
-import { IconButton } from '@agentscope-ai/design';
+import { IconButton } from '@prowlrbot/design';
 import { SparkAttachmentLine } from '@agentscope-ai/icons';
 
 export default function () {

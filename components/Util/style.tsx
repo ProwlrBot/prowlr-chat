@@ -4,7 +4,7 @@
  * Instead of pulling theme tokens from antd's ConfigProvider we read them
  * from CSS custom-properties that the consumer (ProwlrBot console) is
  * expected to provide.  The `prefixCls` value comes from
- * `@agentscope-ai/design`'s ConfigProvider context — the same place it
+ * `@prowlrbot/design`'s ConfigProvider context — the same place it
  * always came from — so class-name generation is unchanged.
  *
  * The template-literal API is intentionally identical to antd-style so

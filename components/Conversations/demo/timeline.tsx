@@ -1,5 +1,5 @@
-import { Button } from '@agentscope-ai/design';
-import { createStyles } from 'antd-style';
+import { Button } from '@prowlrbot/design';
+import { createStyles } from '../../Util/style';
 import { ReactNode, useState } from 'react';
 import { HistoryPanel } from '@agentscope-ai/chat';
 import { SparkDeleteLine, SparkEditLine, SparkPlusLine } from '@agentscope-ai/icons';

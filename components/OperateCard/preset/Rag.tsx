@@ -1,5 +1,5 @@
 import { OperateCard, useProviderContext, Markdown } from '@agentscope-ai/chat';
-import { Empty, IconButton, Tag } from '@agentscope-ai/design';
+import { Empty, IconButton, Tag } from '@prowlrbot/design';
 import { SparkBookLine, SparkDownLine, SparkUpLine, SparkWarningCircleFill } from '@agentscope-ai/icons';
 import { Flex, Image } from '../../Util/primitives';
 

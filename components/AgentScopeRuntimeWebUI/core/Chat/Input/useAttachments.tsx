@@ -1,6 +1,6 @@
 import { IAgentScopeRuntimeWebUISenderAttachmentsOptions } from "@agentscope-ai/chat";
 import Upload from '../../../../Util/Upload';
-import { IconButton } from "@agentscope-ai/design";
+import { IconButton } from "@prowlrbot/design";
 import { SparkAttachmentLine } from "@agentscope-ai/icons";
 import { Sender, Attachments } from '@agentscope-ai/chat';
 import { useGetState } from "ahooks";

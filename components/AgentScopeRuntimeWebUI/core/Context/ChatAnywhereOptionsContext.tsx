@@ -2,7 +2,7 @@ import { useResponsive } from "ahooks";
 import { IAgentScopeRuntimeWebUIOptions } from "@agentscope-ai/chat";
 import { createContext, useContextSelector } from 'use-context-selector';
 import { useMemo } from "react";
-import { ConfigProvider, generateTheme, generateThemeByToken } from '@agentscope-ai/design';
+import { ConfigProvider, generateTheme, generateThemeByToken } from '@prowlrbot/design';
 
 
 const ChatAnywhereOptionsContext = createContext<IAgentScopeRuntimeWebUIOptions>(undefined);

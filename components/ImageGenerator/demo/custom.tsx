@@ -1,6 +1,6 @@
 import { ImageGenerator } from '@agentscope-ai/chat';
 import { Flex } from 'antd';
-import { createStyles } from 'antd-style';
+import { createStyles } from '../../Util/style';
 
 
 const useStyles = createStyles(({ token }) => {

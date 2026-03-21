@@ -1,7 +1,7 @@
 
 import { OperateCard, useProviderContext } from '@agentscope-ai/chat';
 import { SparkCopyLine, SparkLoadingLine, SparkToolLine, SparkTrueLine } from '@agentscope-ai/icons';
-import { CodeBlock, CollapsePanel, IconButton } from '@agentscope-ai/design';
+import { CodeBlock, CollapsePanel, IconButton } from '@prowlrbot/design';
 import { copy } from '../../Util/copy';
 import { useRef, useState } from 'react';
 

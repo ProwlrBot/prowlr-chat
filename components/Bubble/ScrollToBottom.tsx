@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { useProviderContext } from '@agentscope-ai/chat';
 import cls from 'classnames';
 import { ScrollToBottomOptions, useStickToBottomContext } from '../StickToBottom';
-import { IconButton } from '@agentscope-ai/design';
+import { IconButton } from '@prowlrbot/design';
 import { SparkDownArrowLine } from '@agentscope-ai/icons';
 
 
