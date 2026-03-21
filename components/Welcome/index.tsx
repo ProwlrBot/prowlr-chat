@@ -1,6 +1,4 @@
-import React, { useMemo } from 'react';
-import { createGlobalStyle } from '../Util/style';
-import { useProviderContext } from '@prowlrbot/chat';
+import React from 'react';
 export interface IWelcomeProps {
   /**
    * @description 欢迎页面的主标题，支持文本或React元素
@@ -27,45 +25,17 @@ export interface IWelcomeProps {
   style?: React.CSSProperties;
 }
 
-const Style = createGlobalStyle`
-.${(p) => p.theme.prefixCls}-welcome {
-  display: flex;
-  align-items: center;
+export default function Welcome(props: IWelcomeProps) {
+  const logoEle = typeof props.logo === 'string'
+    ? <img style={{ display: 'block', marginRight: 20 }} src={props.logo} alt="" />
+    : props.logo;
 
-  &-logo {
-    display: block;
-    margin-right: 20px;
-  }
-
-  &-title {
-    font-size: 24px;
-    line-height: 36px;
-    font-weight: bold;
-    color: ${(p) => p.theme.colorText};
-  }
-
-  &-desc {
-    margin-top: 4px;
-    font-size: 24px;
-    line-height: 36px;
-    color: ${(p) => p.theme.colorTextSecondary};
-  }
-}
-`;
-
-export default function (props: IWelcomeProps) {
-  const { getPrefixCls } = useProviderContext();
-  const prefix = getPrefixCls('welcome');
-  const logoEle = typeof props.logo === 'string' ? <img className={prefix + '-logo'} src={props.logo} /> : props.logo;
-
-
-  return <>
-    <Style />
-    <div className={prefix} style={props.style}>
+  return (
+    <div style={{ display: 'flex', alignItems: 'center', ...props.style }}>
       {logoEle}
       <div>
-        {<div className={prefix + '-title'}>{props.title}</div>}
-        {<div className={prefix + '-desc'}>{props.desc}</div>}
+        <div style={{ fontSize: 24, lineHeight: '36px', fontWeight: 'bold', color: 'var(--pb-text-primary, #fafafa)' }}>{props.title}</div>
+        <div style={{ marginTop: 4, fontSize: 24, lineHeight: '36px', color: 'var(--pb-text-secondary, #a1a1aa)' }}>{props.desc}</div>
       </div>
     </div>
   </>;

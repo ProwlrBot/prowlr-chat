@@ -1,8 +1,5 @@
 import React from 'react';
 import { Avatar } from '../Util/primitives';
-import { useProviderContext } from '@prowlrbot/chat';
-import { SparkRightArrowLine } from '@agentscope-ai/icons';
-import Style from './style';
 
 export interface IWelcomePromptsProps {
   /**
@@ -37,53 +34,50 @@ export interface IWelcomePromptsProps {
 
 export default function WelcomePrompts(props: IWelcomePromptsProps) {
   const { greeting, avatar, description, prompts, onClick } = props;
-  const prefixCls = useProviderContext().getPrefixCls('welcome-prompts');
 
-  return <>
-    <Style />
-    <div className={prefixCls}>
+  return (
+    <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 16 }}>
       {avatar && (
         typeof avatar === 'string'
           ? <Avatar src={avatar} shape="square" size={64} />
           : avatar
       )}
-      {greeting && <div className={`${prefixCls}-greeting`}>{greeting}</div>}
-      {description && <div className={`${prefixCls}-description`}>{description}</div>}
-      {prompts?.length > 0 && (
-        <div className={`${prefixCls}-prompts`}>
+      {greeting && <div style={{ fontSize: 24, fontWeight: 'bold', color: 'var(--pb-text-primary, #fafafa)' }}>{greeting}</div>}
+      {description && <div style={{ fontSize: 14, color: 'var(--pb-text-secondary, #a1a1aa)' }}>{description}</div>}
+      {prompts && prompts.length > 0 && (
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, justifyContent: 'center' }}>
           {prompts.map(item => {
             const prompt = typeof item === 'string'
               ? { label: item, value: item }
               : { ...item, label: item.label || item.value, value: item.value };
 
             return (
-              <Prompt key={prompt.value} prompt={prompt} prefixCls={prefixCls} onClick={onClick} />
+              <Prompt key={prompt.value} prompt={prompt} onClick={onClick} />
             );
           })}
         </div>
       )}
     </div>
-  </>;
+  );
 }
 
 function Prompt(props: {
   prompt: { label: string; value: string; icon?: React.ReactElement };
-  prefixCls: string;
   onClick?: (query: string) => void;
 }) {
-  const { prefixCls } = props;
-
   return (
-    <div className={`${prefixCls}-prompt`} onClick={() => props.onClick?.(props.prompt.value)}>
-      <img
-        className={`${prefixCls}-prompt-icon`}
-        src="https://img.alicdn.com/imgextra/i3/O1CN01822qqr1PVyaK7MYtn_!!6000000001847-2-tps-40-40.png"
-        alt=""
-      />
-      <span className={`${prefixCls}-prompt-label`}>
-        {props.prompt.label}
-      </span>
-      <SparkRightArrowLine />
+    <div
+      onClick={() => props.onClick?.(props.prompt.value)}
+      style={{
+        display: 'flex', alignItems: 'center', gap: 8, padding: '8px 16px',
+        borderRadius: 8, border: '1px solid var(--pb-border, #3f3f46)',
+        background: 'var(--pb-bg-surface, #18181b)', cursor: 'pointer',
+        color: 'var(--pb-text-primary, #fafafa)', fontSize: 14,
+      }}
+    >
+      {props.prompt.icon}
+      <span>{props.prompt.label}</span>
+      <span style={{ marginLeft: 'auto', color: 'var(--pb-text-tertiary, #71717a)' }}>→</span>
     </div>
   );
 }
