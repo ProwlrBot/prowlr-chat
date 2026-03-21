@@ -591,8 +591,9 @@ export const Image: React.FC<ImageProps> & { PreviewGroup: React.FC<{ children: 
 /* ================================================================== */
 /*  Button (type-only import replacement)                              */
 /* ================================================================== */
-export interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
+export interface ButtonProps extends Omit<React.ButtonHTMLAttributes<HTMLButtonElement>, 'type'> {
   type?: 'default' | 'primary' | 'text' | 'link';
+  htmlType?: 'button' | 'reset' | 'submit';
   size?: 'small' | 'middle' | 'large';
   shape?: 'default' | 'circle' | 'round';
   icon?: React.ReactNode;
