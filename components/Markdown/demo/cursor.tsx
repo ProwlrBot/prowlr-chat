@@ -1,4 +1,4 @@
-import { Markdown } from '@agentscope-ai/chat';
+import { Markdown } from '@prowlrbot/chat';
 
 
 const content = `Hello, world!`;

@@ -1,6 +1,6 @@
 import React from 'react';
 import cls from 'classnames';
-import { useProviderContext } from '@agentscope-ai/chat';
+import { useProviderContext } from '@prowlrbot/chat';
 import Style from './style';
 
 export interface MediaInfoProps {

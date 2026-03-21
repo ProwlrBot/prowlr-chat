@@ -1,4 +1,4 @@
-import { Bubble, DefaultCards } from '@agentscope-ai/chat';
+import { Bubble, DefaultCards } from '@prowlrbot/chat';
 
 export default function () {
   return <Bubble cards={[

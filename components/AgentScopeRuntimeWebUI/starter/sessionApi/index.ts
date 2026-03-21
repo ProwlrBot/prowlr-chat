@@ -1,4 +1,4 @@
-import { IAgentScopeRuntimeWebUISessionAPI } from '@agentscope-ai/chat';
+import { IAgentScopeRuntimeWebUISessionAPI } from '@prowlrbot/chat';
 import { IAgentScopeRuntimeWebUISession } from '../../core/types/ISessions';
 
 class SessionApi implements IAgentScopeRuntimeWebUISessionAPI {

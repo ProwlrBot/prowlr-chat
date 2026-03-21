@@ -1,5 +1,5 @@
 import React, { ReactElement } from 'react';
-import { useProviderContext } from '@agentscope-ai/chat';
+import { useProviderContext } from '@prowlrbot/chat';
 import { IconButton } from '@prowlrbot/design';
 import Style from './style/footer';
 

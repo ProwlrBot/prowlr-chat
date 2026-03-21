@@ -1,4 +1,4 @@
-import { useProviderContext } from '@agentscope-ai/chat';
+import { useProviderContext } from '@prowlrbot/chat';
 import { createGlobalStyle } from '../../../../Util/style';
 import classNames from 'classnames';
 

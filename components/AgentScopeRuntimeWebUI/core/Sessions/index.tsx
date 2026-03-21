@@ -2,11 +2,11 @@ import { useContextSelector } from "use-context-selector";
 import { ChatAnywhereSessionsContext, useChatAnywhereSessions } from "../Context/ChatAnywhereSessionsContext";
 import { Button, IconButton } from "@prowlrbot/design";
 import { ChatAnywhereInputContext } from "../Context/ChatAnywhereInputContext";
-import { useProviderContext } from "@agentscope-ai/chat";
+import { useProviderContext } from "@prowlrbot/chat";
 import { useChatAnywhereOptions } from "../Context/ChatAnywhereOptionsContext";
 import React, { useContext, useMemo } from "react";
 import { SparkDeleteLine, SparkOperateLeftLine, SparkOperateRightLine, SparkPlusLine } from "@agentscope-ai/icons";
-import { HistoryPanel } from '@agentscope-ai/chat';
+import { HistoryPanel } from '@prowlrbot/chat';
 import { ChatAnyWhereLayoutContext } from "../Context/ChatAnywhereLayoutContext";
 import cls from 'classnames';
 

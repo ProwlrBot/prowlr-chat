@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { Modal, Image as ImageViewer } from '../../../Util/primitives';
-import { useProviderContext } from "@agentscope-ai/chat";
+import { useProviderContext } from "@prowlrbot/chat";
 import { SparkFalseLine, SparkPlayCircleFill } from "@agentscope-ai/icons";
 
 export default function (props) {

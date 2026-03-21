@@ -1,5 +1,5 @@
 import { createContext, useContextSelector } from 'use-context-selector';
-import { IAgentScopeRuntimeWebUIInputContext } from '@agentscope-ai/chat';
+import { IAgentScopeRuntimeWebUIInputContext } from '@prowlrbot/chat';
 import { useGetState } from 'ahooks';
 
 export const ChatAnywhereInputContext = createContext<IAgentScopeRuntimeWebUIInputContext>({

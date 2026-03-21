@@ -7,7 +7,7 @@ import AudioIcon from './AudioIcon';
 import Progress from './Progress';
 import VideoIcon from './VideoIcon';
 import Style from '../style/fileCard';
-import { useProviderContext } from '@agentscope-ai/chat';
+import { useProviderContext } from '@prowlrbot/chat';
 import { SparkFalseLine } from '@agentscope-ai/icons';
 
 

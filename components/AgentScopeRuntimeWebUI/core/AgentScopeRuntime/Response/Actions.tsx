@@ -1,7 +1,7 @@
 import { SparkCopyLine, SparkReplaceLine } from "@agentscope-ai/icons";
 import { IAgentScopeRuntimeResponse } from "../types";
 import AgentScopeRuntimeResponseBuilder from "./Builder";
-import { Bubble } from "@agentscope-ai/chat";
+import { Bubble } from "@prowlrbot/chat";
 import { Tooltip } from "@prowlrbot/design";
 import { copy } from "../../../../Util/copy";
 import compact from 'lodash/compact';

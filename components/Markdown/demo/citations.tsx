@@ -1,5 +1,5 @@
 import React from 'react';
-import { Markdown } from '@agentscope-ai/chat';
+import { Markdown } from '@prowlrbot/chat';
 
 const content = `杭州今天和未来几天的天气预报如下：
 

@@ -1,4 +1,4 @@
-import { WelcomePrompts } from '@agentscope-ai/chat';
+import { WelcomePrompts } from '@prowlrbot/chat';
 
 export default function () {
   return (

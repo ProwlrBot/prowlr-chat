@@ -1,7 +1,7 @@
 
 import { produce } from "immer";
 import { IAgentScopeRuntimeResponse, AgentScopeRuntimeRunStatus, IAgentScopeRuntimeMessage, IContent, AgentScopeRuntimeContentType, ITextContent, IImageContent, IDataContent, AgentScopeRuntimeMessageType } from "../types";
-import { uuid } from "@agentscope-ai/chat";
+import { uuid } from "@prowlrbot/chat";
 
 class AgentScopeRuntimeResponseBuilder {
 

@@ -1,5 +1,5 @@
 import { CodeBlock } from "@prowlrbot/design";
-import { Accordion, Bubble, DefaultCards } from "@agentscope-ai/chat";
+import { Accordion, Bubble, DefaultCards } from "@prowlrbot/chat";
 import { SparkCopyLine, SparkThumbsUpLine, SparkThumbsDownLine, SparkReplaceLine, SparkCheckCircleLine } from '@agentscope-ai/icons';
 
 import { Flex } from "antd";

@@ -3,7 +3,7 @@ import type { BubbleProps } from './interface';
 import ScrollToBottom from './ScrollToBottom';
 import { StickToBottom, useStickToBottomContext } from '../StickToBottom';
 import Style from './style/list';
-import { useProviderContext } from '@agentscope-ai/chat';
+import { useProviderContext } from '@prowlrbot/chat';
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import cls from 'classnames';
 import { useInViewport, useMount, usePrevious } from 'ahooks';

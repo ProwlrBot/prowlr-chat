@@ -1,4 +1,4 @@
-import { DeepThinking } from '@agentscope-ai/chat';
+import { DeepThinking } from '@prowlrbot/chat';
 import { Flex } from 'antd'
 
 

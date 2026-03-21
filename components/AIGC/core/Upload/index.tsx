@@ -1,11 +1,11 @@
 import React from 'react';
 import cls from 'classnames';
-import { useProviderContext } from '@agentscope-ai/chat';
+import { useProviderContext } from '@prowlrbot/chat';
 import { SparkPlusLine } from '@agentscope-ai/icons';
 import Upload from '../../../Util/Upload';
 type DraggerProps = any;
 import Style from './style';
-import { IChatAnywhereConfigOnUpload } from '@agentscope-ai/chat/ChatAnywhere/hooks/types';
+import { IChatAnywhereConfigOnUpload } from '@prowlrbot/chat/ChatAnywhere/hooks/types';
 
 type MediaUploadProps = Omit<DraggerProps, keyof IChatAnywhereConfigOnUpload> &
   IChatAnywhereConfigOnUpload & {

@@ -1,10 +1,10 @@
 import { useCallback } from "react";
-import { useProviderContext, ChatInput, Disclaimer } from '@agentscope-ai/chat';
+import { useProviderContext, ChatInput, Disclaimer } from '@prowlrbot/chat';
 import { useChatAnywhereOptions } from "../../Context/ChatAnywhereOptionsContext";
 import { useGetState } from 'ahooks';
 import { useChatAnywhereInput } from "../../Context/ChatAnywhereInputContext";
 import useAttachments from "./useAttachments";
-import { IAgentScopeRuntimeWebUIInputData } from "@agentscope-ai/chat";
+import { IAgentScopeRuntimeWebUIInputData } from "@prowlrbot/chat";
 
 export interface InputProps {
   onCancel: () => void;

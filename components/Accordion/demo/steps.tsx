@@ -1,4 +1,4 @@
-import { Accordion } from '@agentscope-ai/chat';
+import { Accordion } from '@prowlrbot/chat';
 import { Flex } from 'antd'
 import { CodeBlock } from '@prowlrbot/design';
 import { SparkCheckCircleLine, SparkTimeLine, SparkTimestampLine } from '@agentscope-ai/icons';

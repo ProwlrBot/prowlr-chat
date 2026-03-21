@@ -1,4 +1,4 @@
-import { IAgentScopeRuntimeWebUIMessage } from "@agentscope-ai/chat";
+import { IAgentScopeRuntimeWebUIMessage } from "@prowlrbot/chat";
 
 
 export interface IAgentScopeRuntimeWebUISession {

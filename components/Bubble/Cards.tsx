@@ -1,5 +1,5 @@
 import React, { useContext, useMemo } from 'react';
-import { useChatAnywhere, useCustomCardsContext } from '@agentscope-ai/chat';
+import { useChatAnywhere, useCustomCardsContext } from '@prowlrbot/chat';
 
 
 interface ICardProps {

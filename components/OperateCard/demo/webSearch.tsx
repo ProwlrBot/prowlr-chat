@@ -1,4 +1,4 @@
-import { WebSearch } from "@agentscope-ai/chat";
+import { WebSearch } from "@prowlrbot/chat";
 
 export default function () {
   return <WebSearch

@@ -1,4 +1,4 @@
-import { IAgentScopeRuntimeWebUIMessage, IAgentScopeRuntimeWebUIMessagesContext } from "@agentscope-ai/chat";
+import { IAgentScopeRuntimeWebUIMessage, IAgentScopeRuntimeWebUIMessagesContext } from "@prowlrbot/chat";
 import { useGetState } from 'ahooks';
 import React from "react";
 import { createContext, useContextSelector } from 'use-context-selector';

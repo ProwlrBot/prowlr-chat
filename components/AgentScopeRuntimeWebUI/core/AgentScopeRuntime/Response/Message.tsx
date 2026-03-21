@@ -1,5 +1,5 @@
 import React from "react";
-import { Markdown } from '@agentscope-ai/chat';
+import { Markdown } from '@prowlrbot/chat';
 import { AgentScopeRuntimeContentType, AgentScopeRuntimeRunStatus, IAgentScopeRuntimeMessage } from "../types";
 
 const Message = React.memo(function ({ data }: { data: IAgentScopeRuntimeMessage }) {

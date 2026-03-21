@@ -1,5 +1,5 @@
 
-import { OperateCard, useProviderContext } from '@agentscope-ai/chat';
+import { OperateCard, useProviderContext } from '@prowlrbot/chat';
 import { Image } from '../Util/primitives';
 import actionMap from './actionMap';
 

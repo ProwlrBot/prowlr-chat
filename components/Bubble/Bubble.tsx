@@ -2,7 +2,7 @@ import classnames from 'classnames';
 import React from 'react';
 import type { BubbleProps } from './interface';
 import Style from './style/index';
-import { Markdown, useProviderContext } from '@agentscope-ai/chat';
+import { Markdown, useProviderContext } from '@prowlrbot/chat';
 import Cards from './Cards';
 import Spin from './Spin';
 import Avatar from './Avatar';

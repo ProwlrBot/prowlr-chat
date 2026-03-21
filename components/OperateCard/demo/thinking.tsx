@@ -1,4 +1,4 @@
-import { Thinking } from "@agentscope-ai/chat";
+import { Thinking } from "@prowlrbot/chat";
 
 export default function () {
   return <Thinking

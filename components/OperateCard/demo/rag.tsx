@@ -1,4 +1,4 @@
-import { Rag } from '@agentscope-ai/chat';
+import { Rag } from '@prowlrbot/chat';
 import { Flex } from 'antd';
 
 export default function () {

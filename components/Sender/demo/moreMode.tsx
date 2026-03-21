@@ -1,5 +1,5 @@
 import React from 'react';
-import { ChatInput } from '@agentscope-ai/chat';
+import { ChatInput } from '@prowlrbot/chat';
 import { SparkMagicNoteLine } from '@agentscope-ai/icons';
 
 export default function () {

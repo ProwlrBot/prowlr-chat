@@ -1,4 +1,4 @@
-import { ChatInput } from "@agentscope-ai/chat";
+import { ChatInput } from "@prowlrbot/chat";
 
 export default function () {
   return <div style={{ width: '100%' }}>

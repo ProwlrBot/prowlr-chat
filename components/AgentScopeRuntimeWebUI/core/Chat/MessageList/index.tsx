@@ -1,4 +1,4 @@
-import { Bubble, useProviderContext } from "@agentscope-ai/chat";
+import { Bubble, useProviderContext } from "@prowlrbot/chat";
 import { ChatAnywhereMessagesContext } from "../../Context/ChatAnywhereMessagesContext";
 import { useContextSelector } from "use-context-selector";
 import { ChatAnywhereSessionsContext } from "../../Context/ChatAnywhereSessionsContext";

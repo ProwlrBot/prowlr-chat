@@ -1,5 +1,5 @@
 import Layout from '../Layout';
-import type { IAgentScopeRuntimeWebUIOptions } from '@agentscope-ai/chat';
+import type { IAgentScopeRuntimeWebUIOptions } from '@prowlrbot/chat';
 import { forwardRef, useMemo, useState } from 'react';
 import AgentScopeRuntimeRequestCard from '../AgentScopeRuntime/Request/Card';
 import AgentScopeRuntimeResponseCard from '../AgentScopeRuntime/Response/Card';

@@ -1,7 +1,7 @@
 import Upload, { type UploadProps, type GetProp, type GetRef, type UploadFile } from '../Util/Upload';
 import classnames from 'classnames';
 import React from 'react';
-import { useProviderContext } from '@agentscope-ai/chat';
+import { useProviderContext } from '@prowlrbot/chat';
 
 import { useEvent, useMergedState } from 'rc-util';
 import DropArea from './DropArea';

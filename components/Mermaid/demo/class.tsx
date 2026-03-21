@@ -1,4 +1,4 @@
-import { Mermaid } from '@agentscope-ai/chat';
+import { Mermaid } from '@prowlrbot/chat';
 import React from 'react';
 
 const classDiagram = `classDiagram

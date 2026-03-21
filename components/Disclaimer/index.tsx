@@ -1,6 +1,6 @@
 import React from 'react';
 import Style from './style';
-import { useProviderContext } from '@agentscope-ai/chat';
+import { useProviderContext } from '@prowlrbot/chat';
 
 
 

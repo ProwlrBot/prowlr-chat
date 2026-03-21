@@ -1,4 +1,4 @@
-import { Markdown } from '@agentscope-ai/chat';
+import { Markdown } from '@prowlrbot/chat';
 
 
 const content = `根据您的需求，以下是几款专为拍照优化的手机推荐：

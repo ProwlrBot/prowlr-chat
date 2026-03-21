@@ -1,4 +1,4 @@
-import { ImageGenerator } from '@agentscope-ai/chat';
+import { ImageGenerator } from '@prowlrbot/chat';
 import { Flex } from 'antd';
 import { createStyles } from '../../Util/style';
 

@@ -2,7 +2,7 @@ import { memo, useCallback, useMemo } from 'react';
 import MarkdownX from './core';
 import type { MarkdownProps } from './types';
 import useTyping from './core/hooks/useTyping';
-import { useProviderContext } from '@agentscope-ai/chat';
+import { useProviderContext } from '@prowlrbot/chat';
 import classNames from 'classnames';
 import Null from './core/components/Null';
 import CodeBlock from './core/components/CodeBlock';

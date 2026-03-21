@@ -1,7 +1,7 @@
 
 import { AgentScopeRuntimeContentType, IAgentScopeRuntimeRequest } from '../types';
 import { useMemo } from 'react';
-import { Bubble } from '@agentscope-ai/chat';
+import { Bubble } from '@prowlrbot/chat';
 
 export default function AgentScopeRuntimeRequestCard(props: {
   data: IAgentScopeRuntimeRequest;

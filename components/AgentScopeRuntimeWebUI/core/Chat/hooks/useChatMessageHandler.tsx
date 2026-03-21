@@ -1,7 +1,7 @@
-import { uuid } from "@agentscope-ai/chat";
+import { uuid } from "@prowlrbot/chat";
 import { useCallback } from "react";
 import ReactDOM from "react-dom";
-import { IAgentScopeRuntimeWebUIMessage } from "@agentscope-ai/chat";
+import { IAgentScopeRuntimeWebUIMessage } from "@prowlrbot/chat";
 import { useChatAnywhereMessages } from "../../Context/ChatAnywhereMessagesContext";
 import AgentScopeRuntimeRequestBuilder from "../../AgentScopeRuntime/Request/Builder";
 import { InputProps } from "../Input";

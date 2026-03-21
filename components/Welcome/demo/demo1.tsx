@@ -1,4 +1,4 @@
-import { ChatInput, Welcome } from '@agentscope-ai/chat';
+import { ChatInput, Welcome } from '@prowlrbot/chat';
 import { Flex } from "antd";
 
 

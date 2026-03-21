@@ -1,6 +1,6 @@
 import React, { useMemo } from "react";
 import { createGlobalStyle } from '../../Util/style';
-import { useProviderContext } from '@agentscope-ai/chat'
+import { useProviderContext } from '@prowlrbot/chat'
 import { SparkFalseLine } from "@agentscope-ai/icons";
 import { Tooltip } from "@prowlrbot/design";
 

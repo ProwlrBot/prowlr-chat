@@ -1,7 +1,7 @@
 import { Button, IconButton } from '@prowlrbot/design';
 import { createStyles } from '../../Util/style';
 import { ReactNode, useState } from 'react';
-import { HistoryPanel } from '@agentscope-ai/chat';
+import { HistoryPanel } from '@prowlrbot/chat';
 import { SparkDeleteLine, SparkEditLine, SparkOperateLeftLine, SparkOperateRightLine, SparkPlusLine } from '@agentscope-ai/icons';
 
 const useStyles = createStyles(({ token }) => {

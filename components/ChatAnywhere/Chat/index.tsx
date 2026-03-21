@@ -1,10 +1,10 @@
 import React, { forwardRef, useState } from 'react';
 import Bubble from '../../Bubble';
 import Input from '../Input';
-import { useInput, useProviderContext } from '@agentscope-ai/chat';
+import { useInput, useProviderContext } from '@prowlrbot/chat';
 import cls from 'classnames';
 import { useTimeout } from 'ahooks';
-import { Disclaimer } from '@agentscope-ai/chat';
+import { Disclaimer } from '@prowlrbot/chat';
 import { useChatAnywhere } from '../hooks/ChatAnywhereProvider';
 import Style from './style';
 

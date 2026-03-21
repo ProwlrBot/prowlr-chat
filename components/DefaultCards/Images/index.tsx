@@ -1,5 +1,5 @@
 import { createGlobalStyle } from '../../Util/style';
-import { useProviderContext } from '@agentscope-ai/chat';
+import { useProviderContext } from '@prowlrbot/chat';
 import { Space, Image as AntdImage } from '../../Util/primitives';
 
 const Style = createGlobalStyle`

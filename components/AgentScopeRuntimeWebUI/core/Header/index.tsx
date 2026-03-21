@@ -1,6 +1,6 @@
 import { useChatAnywhereOptions } from "../Context/ChatAnywhereOptionsContext";
 import { InnerHeader, InnerList, InnerAdder } from '../Sessions';
-import { useProviderContext } from "@agentscope-ai/chat";
+import { useProviderContext } from "@prowlrbot/chat";
 import Style from './styles';
 import { useContext } from "react";
 import { Drawer } from '../../../Util/primitives';

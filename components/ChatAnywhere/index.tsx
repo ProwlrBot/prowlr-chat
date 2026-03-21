@@ -4,7 +4,7 @@ import SessionList from './SessionList';
 import Chat from './Chat';
 import Header from './Header';
 import { v4 as uuid } from 'uuid';
-import { CustomCardsProvider } from '@agentscope-ai/chat';
+import { CustomCardsProvider } from '@prowlrbot/chat';
 import { ChatAnywhereProvider, ChatAnywhereRef, useChatAnywhere } from './hooks/ChatAnywhereProvider';
 import ContextRef from './Chat/Ref';
 import { IChatAnywhereConfig } from './hooks/types';

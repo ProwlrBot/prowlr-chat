@@ -1,8 +1,8 @@
 import { Space } from '../../Util/primitives';
 import React from 'react';
-import { Attachments } from '@agentscope-ai/chat';
+import { Attachments } from '@prowlrbot/chat';
 import { createGlobalStyle } from '../../Util/style';
-import { useProviderContext } from '@agentscope-ai/chat';
+import { useProviderContext } from '@prowlrbot/chat';
 import { SparkDownloadLine } from '@agentscope-ai/icons';
 
 const Style = createGlobalStyle`

@@ -1,5 +1,5 @@
 import { MarkdownProps } from '../../types'
-import { useProviderContext } from '@agentscope-ai/chat';
+import { useProviderContext } from '@prowlrbot/chat';
 
 interface RawProps {
   content: MarkdownProps['content'];

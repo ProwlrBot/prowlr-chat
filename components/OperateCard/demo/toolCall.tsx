@@ -1,4 +1,4 @@
-import { ToolCall } from "@agentscope-ai/chat";
+import { ToolCall } from "@prowlrbot/chat";
 export default function () {
   return <ToolCall
     title="Call Tool"

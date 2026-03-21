@@ -1,4 +1,4 @@
-import { OperateCard, useProviderContext } from '@agentscope-ai/chat';
+import { OperateCard, useProviderContext } from '@prowlrbot/chat';
 import { SparkLoadingLine, SparkMemoryLine } from '@agentscope-ai/icons';
 
 export interface IThinkingProps {

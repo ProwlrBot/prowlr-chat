@@ -1,5 +1,5 @@
 import { Flex } from 'antd';
-import { TodoList } from "@agentscope-ai/chat";
+import { TodoList } from "@prowlrbot/chat";
 
 
 export default function () {

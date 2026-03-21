@@ -4,7 +4,7 @@ import { useAsyncEffect } from 'ahooks';
 import { kebabCase } from 'lodash';
 import { MermaidConfig, Mermaid as MermaidInstance } from 'mermaid';
 import React, { useEffect, useId, useMemo, useState } from 'react';
-import { useProviderContext } from '@agentscope-ai/chat';
+import { useProviderContext } from '@prowlrbot/chat';
 import { createGlobalStyle } from '../Util/style';
 
 const Style = createGlobalStyle`

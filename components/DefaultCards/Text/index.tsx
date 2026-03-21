@@ -1,4 +1,4 @@
-import { Markdown } from "@agentscope-ai/chat";
+import { Markdown } from "@prowlrbot/chat";
 
 export default function (props) {
   const cursor = props.data.msgStatus === 'generating';

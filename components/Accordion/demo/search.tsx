@@ -1,5 +1,5 @@
 import React from 'react';
-import { Accordion } from '@agentscope-ai/chat';
+import { Accordion } from '@prowlrbot/chat';
 import { Flex } from 'antd'
 import { SparkDeepSearchLine, SparkCheckCircleLine } from '@agentscope-ai/icons'
 const App = () => <>

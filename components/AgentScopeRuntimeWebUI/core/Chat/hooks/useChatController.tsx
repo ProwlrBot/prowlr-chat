@@ -1,10 +1,10 @@
-import { sleep } from "@agentscope-ai/chat";
+import { sleep } from "@prowlrbot/chat";
 import { useCallback, useEffect, useRef } from "react";
 import { useContextSelector } from "use-context-selector";
 import { ChatAnywhereInputContext } from "../../Context/ChatAnywhereInputContext";
 import { ChatAnywhereSessionsContext } from "../../Context/ChatAnywhereSessionsContext";
 import useChatAnywhereEventEmitter from "../../Context/useChatAnywhereEventEmitter";
-import { IAgentScopeRuntimeWebUIMessage } from "@agentscope-ai/chat";
+import { IAgentScopeRuntimeWebUIMessage } from "@prowlrbot/chat";
 import { InputProps } from "../Input";
 import useChatMessageHandler from "./useChatMessageHandler";
 import useChatRequest from "./useChatRequest";

@@ -1,4 +1,4 @@
-import { CustomCardsProvider } from "@agentscope-ai/chat";
+import { CustomCardsProvider } from "@prowlrbot/chat";
 import { ChatAnywhereInputContextProvider } from "../Context/ChatAnywhereInputContext";
 import { ChatAnywhereOptionsContextProvider } from "../Context/ChatAnywhereOptionsContext";
 import { ChatAnywhereSessionsContextProvider } from "../Context/ChatAnywhereSessionsContext";

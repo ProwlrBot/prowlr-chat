@@ -1,5 +1,5 @@
 import React from 'react';
-import { DeepThinking } from '@agentscope-ai/chat';
+import { DeepThinking } from '@prowlrbot/chat';
 
 interface IProps {
   data: {

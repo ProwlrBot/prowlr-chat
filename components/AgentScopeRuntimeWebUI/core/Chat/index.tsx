@@ -1,4 +1,4 @@
-import { useProviderContext } from "@agentscope-ai/chat";
+import { useProviderContext } from "@prowlrbot/chat";
 import Input from "./Input";
 import MessageList from "./MessageList";
 import Style from './styles';

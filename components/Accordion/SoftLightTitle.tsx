@@ -1,4 +1,4 @@
-import { useProviderContext } from '@agentscope-ai/chat';
+import { useProviderContext } from '@prowlrbot/chat';
 // theme detection via provider context
 
 export default function (props: { children }) {

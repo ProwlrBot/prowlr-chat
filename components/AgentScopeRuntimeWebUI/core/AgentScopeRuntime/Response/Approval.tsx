@@ -1,4 +1,4 @@
-import { StatusCard } from '@agentscope-ai/chat';
+import { StatusCard } from '@prowlrbot/chat';
 import { Flex } from '../../../../Util/primitives';
 import { Button, Popover } from '@prowlrbot/design';
 

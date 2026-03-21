@@ -1,5 +1,5 @@
 import React, { useContext, useState } from "react";
-import { useProviderContext } from "@agentscope-ai/chat";
+import { useProviderContext } from "@prowlrbot/chat";
 import { isMobileHook } from "../Layout";
 import { useChatAnywhere } from "../hooks/ChatAnywhereProvider";
 import { useSessionList } from "../hooks/useSessionList";

@@ -1,4 +1,4 @@
-import { AgentScopeRuntimeWebUI, IAgentScopeRuntimeWebUIRef, ChatInput } from '@agentscope-ai/chat';
+import { AgentScopeRuntimeWebUI, IAgentScopeRuntimeWebUIRef, ChatInput } from '@prowlrbot/chat';
 import { Flex } from '../../Util/primitives';
 import OptionsPanel from './OptionsPanel';
 import { useMemo, useRef, useState } from 'react';

@@ -1,4 +1,4 @@
-import { DeviceAction, IDeviceActionProps } from "@agentscope-ai/chat";
+import { DeviceAction, IDeviceActionProps } from "@prowlrbot/chat";
 import { Flex } from "antd";
 
 const actions = [

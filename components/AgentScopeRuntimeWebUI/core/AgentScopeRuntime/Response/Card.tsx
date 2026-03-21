@@ -5,7 +5,7 @@ import Message from "./Message";
 import Tool from "./Tool";
 import Reasoning from "./Reasoning";
 import Error from "./Error";
-import { Bubble } from "@agentscope-ai/chat";
+import { Bubble } from "@prowlrbot/chat";
 import Actions from "./Actions";
 
 export default function AgentScopeRuntimeResponseCard(props: {

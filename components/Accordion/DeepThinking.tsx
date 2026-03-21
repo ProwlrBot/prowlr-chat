@@ -1,5 +1,5 @@
-import { Accordion } from '@agentscope-ai/chat';
-import { useProviderContext } from '@agentscope-ai/chat';
+import { Accordion } from '@prowlrbot/chat';
+import { useProviderContext } from '@prowlrbot/chat';
 // theme detection via provider context
 import cls from 'classnames';
 

@@ -1,6 +1,6 @@
 import React from 'react';
 import { Avatar } from '../Util/primitives';
-import { useProviderContext } from '@agentscope-ai/chat';
+import { useProviderContext } from '@prowlrbot/chat';
 import { SparkRightArrowLine } from '@agentscope-ai/icons';
 import Style from './style';
 

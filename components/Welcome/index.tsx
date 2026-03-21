@@ -1,6 +1,6 @@
 import React, { useMemo } from 'react';
 import { createGlobalStyle } from '../Util/style';
-import { useProviderContext } from '@agentscope-ai/chat';
+import { useProviderContext } from '@prowlrbot/chat';
 export interface IWelcomeProps {
   /**
    * @description 欢迎页面的主标题，支持文本或React元素

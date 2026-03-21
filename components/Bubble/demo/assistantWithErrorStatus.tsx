@@ -1,4 +1,4 @@
-import { Accordion, Bubble, DefaultCards } from "@agentscope-ai/chat";
+import { Accordion, Bubble, DefaultCards } from "@prowlrbot/chat";
 import { Flex } from "antd";
 import { SparkCopyLine, SparkThumbsUpLine, SparkThumbsDownLine, SparkReplaceLine } from '@agentscope-ai/icons';
 

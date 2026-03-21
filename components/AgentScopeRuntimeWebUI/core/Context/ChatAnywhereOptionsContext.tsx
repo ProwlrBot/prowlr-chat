@@ -1,5 +1,5 @@
 import { useResponsive } from "ahooks";
-import { IAgentScopeRuntimeWebUIOptions } from "@agentscope-ai/chat";
+import { IAgentScopeRuntimeWebUIOptions } from "@prowlrbot/chat";
 import { createContext, useContextSelector } from 'use-context-selector';
 import { useMemo } from "react";
 import { ConfigProvider, generateTheme, generateThemeByToken } from '@prowlrbot/design';

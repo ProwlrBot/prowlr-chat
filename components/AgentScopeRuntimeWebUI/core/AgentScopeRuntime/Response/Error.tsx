@@ -1,5 +1,5 @@
 import { IAgentScopeRuntimeError, IAgentScopeRuntimeMessage } from "../types";
-import { Bubble } from "@agentscope-ai/chat";
+import { Bubble } from "@prowlrbot/chat";
 
 
 export default function Error({ data }: { data: IAgentScopeRuntimeError | IAgentScopeRuntimeMessage }) {

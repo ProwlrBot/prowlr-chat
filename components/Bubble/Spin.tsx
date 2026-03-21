@@ -1,4 +1,4 @@
-import { useProviderContext } from "@agentscope-ai/chat";
+import { useProviderContext } from "@prowlrbot/chat";
 
 export default function () {
   const { getPrefixCls } = useProviderContext();

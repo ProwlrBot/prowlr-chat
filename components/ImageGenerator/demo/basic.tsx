@@ -1,4 +1,4 @@
-import { ImageGenerator } from '@agentscope-ai/chat';
+import { ImageGenerator } from '@prowlrbot/chat';
 import { useTimeout } from 'ahooks';
 import { Flex } from 'antd';
 import { useState } from 'react';

@@ -1,4 +1,4 @@
-import { Attachments } from '@agentscope-ai/chat';
+import { Attachments } from '@prowlrbot/chat';
 import { App, Flex } from 'antd';
 import React from 'react';
 

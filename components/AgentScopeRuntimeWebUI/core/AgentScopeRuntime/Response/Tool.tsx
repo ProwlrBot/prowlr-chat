@@ -1,6 +1,6 @@
 import React from "react";
 import { AgentScopeRuntimeRunStatus, IAgentScopeRuntimeMessage, IDataContent } from "../types";
-import { ToolCall } from '@agentscope-ai/chat';
+import { ToolCall } from '@prowlrbot/chat';
 import { useChatAnywhereOptions } from "../../Context/ChatAnywhereOptionsContext";
 import Approval from "./Approval";
 

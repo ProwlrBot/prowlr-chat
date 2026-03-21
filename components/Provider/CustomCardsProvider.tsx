@@ -1,6 +1,6 @@
 import React, { createContext } from "react";
 import { ProviderProps } from './types';
-import { DefaultCards } from '@agentscope-ai/chat';
+import { DefaultCards } from '@prowlrbot/chat';
 
 
 export const CustomCardsContext = createContext<ProviderProps['cardConfig']>(undefined);

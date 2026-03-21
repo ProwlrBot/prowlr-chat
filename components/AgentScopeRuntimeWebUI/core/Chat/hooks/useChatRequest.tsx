@@ -1,9 +1,9 @@
-import { sleep, Stream } from "@agentscope-ai/chat";
+import { sleep, Stream } from "@prowlrbot/chat";
 import { useCallback, useRef, useEffect } from "react";
 import { useChatAnywhereOptions } from "../../Context/ChatAnywhereOptionsContext";
 import AgentScopeRuntimeResponseBuilder from "../../AgentScopeRuntime/Response/Builder";
 import { AgentScopeRuntimeRunStatus, AgentScopeRuntimeMessageType } from "../../AgentScopeRuntime/types";
-import { IAgentScopeRuntimeWebUIMessage } from "@agentscope-ai/chat";
+import { IAgentScopeRuntimeWebUIMessage } from "@prowlrbot/chat";
 import { IAgentScopeRuntimeWebUIInputData } from "../../types";
 
 interface UseChatRequestOptions {

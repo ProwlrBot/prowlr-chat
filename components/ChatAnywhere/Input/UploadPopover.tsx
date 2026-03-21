@@ -1,7 +1,7 @@
 import React, { useMemo, useRef, useState } from "react";
 import { IconButton, Popover } from "@prowlrbot/design";
 
-import { useProviderContext } from "@agentscope-ai/chat";
+import { useProviderContext } from "@prowlrbot/chat";
 import Upload from '../../Util/Upload';
 import { Flex } from '../../Util/primitives';
 

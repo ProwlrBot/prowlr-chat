@@ -1,7 +1,7 @@
 import { useCallback } from "react";
 import ReactDOM from "react-dom";
 import { useChatAnywhereSessions } from "../../Context/ChatAnywhereSessionsContext";
-import { IAgentScopeRuntimeWebUIMessage } from "@agentscope-ai/chat";
+import { IAgentScopeRuntimeWebUIMessage } from "@prowlrbot/chat";
 
 /**
  * 处理会话创建和更新的 Hook

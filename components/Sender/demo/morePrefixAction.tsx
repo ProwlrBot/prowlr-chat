@@ -1,5 +1,5 @@
 import React from 'react';
-import { Attachments, ChatInput } from '@agentscope-ai/chat';
+import { Attachments, ChatInput } from '@prowlrbot/chat';
 import { GetProp, Upload } from 'antd';
 import { IconButton, Button } from '@prowlrbot/design';
 import { SparkAttachmentLine, SparkDeepSearchLine, SparkKeyboardLine } from '@agentscope-ai/icons';

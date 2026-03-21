@@ -6,7 +6,7 @@ import getValue from 'rc-util/lib/utils/get';
 import React, { useState } from 'react';
 import { useFocusWithin, useEventListener } from 'ahooks';
 import useProxyImperativeHandle from '../Util/hooks/use-proxy-imperative-handle';
-import { useProviderContext } from '@agentscope-ai/chat';
+import { useProviderContext } from '@prowlrbot/chat';
 import SenderHeader, { SendHeaderContext } from './SenderHeader';
 import { ActionButtonContext } from './components/ActionButton';
 import ClearButton from './components/ClearButton';
