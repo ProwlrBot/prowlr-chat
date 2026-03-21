@@ -44,7 +44,7 @@ export default memo(function (props: MarkdownProps) {
   const baseFontSize = props.baseFontSize || 14;
   const baseLineHeight = props.baseLineHeight || 1.7;
   const content = useTyping({ content: props.content, typing: props.typing && !props.animation });
-  const prefixCls = useProviderContext() as { getPrefixCls: (s: string) => string }.getPrefixCls('markdown');
+  const prefixCls = (useProviderContext() as { getPrefixCls: (s: string) => string }).getPrefixCls('markdown');
   const {
     raw = false,
     allowHtml = false,

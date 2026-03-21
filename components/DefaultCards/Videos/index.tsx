@@ -11,7 +11,7 @@ interface VideosProps {
 }
 
 export default function Videos(props: VideosProps) {
-  const prefixCls = useProviderContext() as { getPrefixCls: (s: string) => string }.getPrefixCls('bubble-video');
+  const prefixCls = (useProviderContext() as { getPrefixCls: (s: string) => string }).getPrefixCls('bubble-video');
 
   return <>
     <Style />

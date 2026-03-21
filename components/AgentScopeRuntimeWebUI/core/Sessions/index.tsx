@@ -13,7 +13,7 @@ import cls from 'classnames';
 
 export default function Sessions() {
   const { collapsed } = useContext(ChatAnyWhereLayoutContext);
-  const prefixCls = useProviderContext() as { getPrefixCls: (s: string) => string }.getPrefixCls('chat-anywhere-sessions');
+  const prefixCls = (useProviderContext() as { getPrefixCls: (s: string) => string }).getPrefixCls('chat-anywhere-sessions');
   const leftHeader = useChatAnywhereOptions(v => v.theme?.leftHeader) || {};
 
   return <>
@@ -32,7 +32,7 @@ export default function Sessions() {
 
 export function InnerHeader({ className }: { className?: string }) {
   const leftHeader = useChatAnywhereOptions(v => v.theme?.leftHeader) || {};
-  const prefixCls = useProviderContext() as { getPrefixCls: (s: string) => string }.getPrefixCls('chat-anywhere-sessions');
+  const prefixCls = (useProviderContext() as { getPrefixCls: (s: string) => string }).getPrefixCls('chat-anywhere-sessions');
   const { toggleCollapsed, collapsed } = useContext(ChatAnyWhereLayoutContext);
   const multiple = useChatAnywhereOptions(v => v.session.multiple);
 
@@ -66,7 +66,7 @@ export function InnerHeader({ className }: { className?: string }) {
 export function InnerAdder(props: { style?: React.CSSProperties; narrowMode?: boolean }) {
   const loading = useContextSelector(ChatAnywhereInputContext, v => v.loading);
   const { createSession } = useChatAnywhereSessions();
-  const prefixCls = useProviderContext() as { getPrefixCls: (s: string) => string }.getPrefixCls('chat-anywhere-sessions');
+  const prefixCls = (useProviderContext() as { getPrefixCls: (s: string) => string }).getPrefixCls('chat-anywhere-sessions');
   const { toggleCollapsed } = useContext(ChatAnyWhereLayoutContext);
 
   return <div className={`${prefixCls}-adder`} style={props.style}>
@@ -82,7 +82,7 @@ export function InnerAdder(props: { style?: React.CSSProperties; narrowMode?: bo
 }
 
 export function InnerList(props: { style?: React.CSSProperties, narrowMode?: boolean }) {
-  const prefixCls = useProviderContext() as { getPrefixCls: (s: string) => string }.getPrefixCls('chat-anywhere-sessions');
+  const prefixCls = (useProviderContext() as { getPrefixCls: (s: string) => string }).getPrefixCls('chat-anywhere-sessions');
   const sessions = useContextSelector(ChatAnywhereSessionsContext, v => v.sessions);
   const { changeCurrentSessionId, removeSession } = useChatAnywhereSessions();
   const currentSessionId = useContextSelector(ChatAnywhereSessionsContext, v => v.currentSessionId);

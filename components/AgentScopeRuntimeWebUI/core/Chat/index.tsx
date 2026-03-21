@@ -5,7 +5,7 @@ import Style from './styles';
 import useChatController from "./hooks/useChatController";
 
 export default function Chat() {
-  const prefixCls = useProviderContext() as { getPrefixCls: (s: string) => string }.getPrefixCls('chat-anywhere-chat');
+  const prefixCls = (useProviderContext() as { getPrefixCls: (s: string) => string }).getPrefixCls('chat-anywhere-chat');
   const { handleSubmit, handleCancel } = useChatController();
 
   return <>

@@ -13,7 +13,7 @@ export interface InputProps {
 
 export default function Input(props: InputProps) {
   const [content, setContent, getContent] = useGetState('');
-  const prefixCls = useProviderContext() as { getPrefixCls: (s: string) => string }.getPrefixCls('chat-anywhere-input');
+  const prefixCls = (useProviderContext() as { getPrefixCls: (s: string) => string }).getPrefixCls('chat-anywhere-input');
   const senderOptions = useChatAnywhereOptions(v => v.sender);
   const inputContext = useChatAnywhereInput(v => v);
 

@@ -6,7 +6,7 @@ import cls from "classnames";
 import { IconButton } from "@prowlrbot/design";
 
 export default function Video(props: IVideo) {
-  const prefixCls = useProviderContext() as { getPrefixCls: (s: string) => string }.getPrefixCls('assets-preview-video');
+  const prefixCls = (useProviderContext() as { getPrefixCls: (s: string) => string }).getPrefixCls('assets-preview-video');
   const { width = 1, height = 1, poster, src, ...rest } = props;
   const videoRef = useRef<HTMLVideoElement>(null);
   const [isPlaying, setIsPlaying] = useState(false);

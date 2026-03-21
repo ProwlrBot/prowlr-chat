@@ -47,7 +47,7 @@ export interface IAssetsPreviewProps {
 
 function AssetsPreview(props: IAssetsPreviewProps) {
   const update = useUpdate();
-  const prefixCls = useProviderContext() as { getPrefixCls: (s: string) => string }.getPrefixCls('assets-preview');
+  const prefixCls = (useProviderContext() as { getPrefixCls: (s: string) => string }).getPrefixCls('assets-preview');
   const ref = useRef<HTMLDivElement>(null);
   const { height = 144 } = props;
   const arrowTop = height / 2 - 12;
