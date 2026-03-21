@@ -91,7 +91,7 @@ export function createGlobalStyle(
   ...fns: TemplateFn[]
 ): React.FC {
   function StyleInjector() {
-    const { getPrefixCls } = useProviderContext();
+    const { getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
     const prefixCls = getPrefixCls('');
     // strip trailing dash that getPrefixCls('') might produce
     const prefix = prefixCls.replace(/-$/, '');
@@ -150,7 +150,7 @@ export function createStyles<T extends Record<string, string | CSSObject>>(
     strings.reduce((acc, str, i) => acc + str + (values[i] ?? ''), '');
 
   return function useStyles() {
-    const { getPrefixCls } = useProviderContext();
+    const { getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
     const prefix = (getPrefixCls('') || '').replace(/-$/, '');
     const token = useMemo(() => buildTheme(prefix), [prefix]);
     const id = useId();
