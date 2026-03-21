@@ -38,5 +38,5 @@ export default function Welcome(props: IWelcomeProps) {
         <div style={{ marginTop: 4, fontSize: 24, lineHeight: '36px', color: 'var(--pb-text-secondary, #a1a1aa)' }}>{props.desc}</div>
       </div>
     </div>
-  </>;
+  );
 }
