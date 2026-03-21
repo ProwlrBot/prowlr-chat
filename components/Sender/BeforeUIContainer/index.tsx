@@ -12,7 +12,7 @@ interface IBeforeUIContainerProps {
 
 
 export default function BeforeUIContainer({ leftChildren, rightChildren, children }: IBeforeUIContainerProps) {
-  const prefixCls = useProviderContext() as { getPrefixCls: (s: string) => string }.getPrefixCls('sender-before-ui-container');
+  const prefixCls = (useProviderContext() as { getPrefixCls: (s: string) => string }).getPrefixCls('sender-before-ui-container');
 
   const left = useMemo(() => {
     if (leftChildren) return <div className={`${prefixCls}-left`}>{leftChildren}</div>;

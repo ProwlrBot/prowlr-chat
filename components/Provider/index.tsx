@@ -15,7 +15,7 @@ const SparkChatProvider = (props: ProviderProps) => {
 };
 
 
-export function useProviderContext() as { getPrefixCls: (s: string) => string } {
+export function useProviderContext() {
   const context = React.useContext(ConfigProvider.ConfigContext);
   return context;
 }
