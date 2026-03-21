@@ -436,7 +436,7 @@ export const Popover: React.FC<PopoverProps> = ({
 
   return (
     <div ref={ref} style={{ position: 'relative', display: 'inline-block' }}>
-      {React.cloneElement(children, { onClick: toggle })}
+      {React.cloneElement(children as React.ReactElement<any>, { onClick: toggle })}
       {isOpen && (
         <div
           style={{
