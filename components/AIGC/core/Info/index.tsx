@@ -14,7 +14,7 @@ export interface MediaInfoProps {
 
 const MediaInfo: React.FC<MediaInfoProps> = (props) => {
   const { className, title, description } = props;
-  const { getPrefixCls } = useProviderContext();
+  const { getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
   const prefixCls = getPrefixCls('media-info');
 
   const showContent = !!title || !!description;

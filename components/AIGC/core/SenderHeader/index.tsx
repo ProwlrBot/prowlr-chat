@@ -1,8 +1,8 @@
 import React, { useMemo, useContext } from 'react';
 import cls from 'classnames';
-import { IChatAnywhereConfigOnUpload } from '@prowlrbot/chat/ChatAnywhere/hooks/types';
-import { Attachments, Sender, useProviderContext } from '@prowlrbot/chat';
-import { SendHeaderContext } from '@prowlrbot/chat/Sender/SenderHeader';
+import { IChatAnywhereConfigOnUpload } from '../../../ChatAnywhere/hooks/types';
+import { Attachments, Sender, useProviderContext } from '../../../index';
+import { SendHeaderContext } from '../../../Sender/SenderHeader';
 import MediaUpload from '../Upload';
 import MediaInfo from '../Info';
 type GetProp<T, K extends keyof T> = NonNullable<T[K]>;
