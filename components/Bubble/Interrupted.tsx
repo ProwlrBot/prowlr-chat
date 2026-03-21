@@ -58,7 +58,7 @@ interface IProps {
 
 export default function Interrupted(props: IProps) {
   const { title = 'Answers have stopped', type = 'interrupted', desc } = props;
-  const { getPrefixCls } = useProviderContext();
+  const { getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
   const prefixCls = getPrefixCls('interrupted');
 
 

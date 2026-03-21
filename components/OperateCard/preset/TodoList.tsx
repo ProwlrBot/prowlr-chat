@@ -29,7 +29,7 @@ export interface ITodoListProps {
 
 export default function (props: ITodoListProps) {
 
-  const { getPrefixCls } = useProviderContext();
+  const { getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
   const prefixCls = getPrefixCls('operate-card');
   const { title = 'Task List' } = props;
   const doneCount = props.list.filter((item) => item.status === 'done').length;

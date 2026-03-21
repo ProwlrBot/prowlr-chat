@@ -91,7 +91,7 @@ function LoadMore({ handleLoadMore }: { handleLoadMore: () => Promise<void> }) {
   const [inViewport] = useInViewport(ref)
   const [loading, setLoading] = useState(false)
   const previousInViewport = usePrevious(inViewport)
-  const { getPrefixCls } = useProviderContext();
+  const { getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
   const prefixCls = getPrefixCls('bubble-list');
 
   useEffect(() => {
@@ -117,7 +117,7 @@ const BubbleList: React.ForwardRefRenderFunction<BubbleListRef, BubbleListProps>
 
   const [initial, setInitial] = useState(false);
   const scrollToBottomRef = React.useRef();
-  const { getPrefixCls } = useProviderContext();
+  const { getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
   const prefixCls = getPrefixCls('bubble-list');
 
   React.useImperativeHandle(ref, () => ({

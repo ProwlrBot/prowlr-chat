@@ -30,7 +30,7 @@ export interface IWebSearchProps {
 }
 export default function (props: IWebSearchProps) {
 
-  const { getPrefixCls } = useProviderContext();
+  const { getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
   const prefixCls = getPrefixCls('operate-card');
   const { title = '联网搜索', subTitle } = props;
 

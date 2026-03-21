@@ -5,7 +5,7 @@ import { useCallback, useRef, useState, useEffect } from "react";
 import { IconButton } from "@prowlrbot/design";
 
 export default function Audio(props: IAudio) {
-  const prefixCls = useProviderContext().getPrefixCls("assets-preview-audio");
+  const prefixCls = useProviderContext() as { getPrefixCls: (s: string) => string }.getPrefixCls("assets-preview-audio");
   const audioRef = useRef<HTMLAudioElement>(null);
   const [isPlaying, setIsPlaying] = useState(false);
   const [isMuted, setIsMuted] = useState(false);

@@ -66,7 +66,7 @@ function Images({ images }: { images: string[] }) {
 
 function Item({ item }) {
   const [open, setOpen] = useState(false);
-  const { getPrefixCls } = useProviderContext();
+  const { getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
   const prefixCls = getPrefixCls('operate-card');
 
   return <div className={`${prefixCls}-rag-item`}>
@@ -124,7 +124,7 @@ export default function (props: IRagProps) {
     query,
     filters
   } = props;
-  const { getPrefixCls } = useProviderContext();
+  const { getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
   const prefixCls = getPrefixCls('operate-card');
 
   const children = <OperateCard.LineBody>

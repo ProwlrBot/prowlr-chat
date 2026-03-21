@@ -125,7 +125,7 @@ function getSize(size: number) {
 }
 
 function FileListCard(props: FileListCardProps, ref: React.Ref<HTMLDivElement>) {
-  const { getPrefixCls } = useProviderContext();
+  const { getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
   const { item, onRemove, className, style } = props;
   const context = React.useContext(AttachmentContext);
   const { disabled } = context || {};

@@ -42,7 +42,7 @@ export interface CitationComponentProps extends DefaultRenderProps {
 }
 
 function DefaultRender(props: DefaultRenderProps) {
-  const { getPrefixCls } = useProviderContext();
+  const { getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
   const prefixCls = getPrefixCls('markdown-citation');
   const text = props['data-text'];
   const url = props['data-url'];

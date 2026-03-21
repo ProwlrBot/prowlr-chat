@@ -49,7 +49,7 @@ const Bubble: React.FC<BubbleProps> = (props) => {
     'assistant': 'start',
     'user': 'end',
   }[role] || 'start'
-  const { getPrefixCls } = useProviderContext();
+  const { getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
   const prefixCls = getPrefixCls('bubble');
 
   const mergedCls = classnames(

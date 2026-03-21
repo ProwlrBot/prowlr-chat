@@ -29,7 +29,7 @@ const Style = createGlobalStyle`
 
 
 export default function () {
-  const { getPrefixCls } = useProviderContext();
+  const { getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
   const prefixCls = ('markdown-cursor-underline');
   return <>
     <Style />

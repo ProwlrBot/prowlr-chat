@@ -29,7 +29,7 @@ export interface IDisclaimerProps {
 
 export default function (props: IDisclaimerProps) {
   const { desc = 'AI can also make mistakes, so please check carefully and use it with caution' } = props;
-  const { getPrefixCls } = useProviderContext();
+  const { getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
   const prefixCls = getPrefixCls('disclaimer');
 
   return <>

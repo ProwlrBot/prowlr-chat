@@ -8,7 +8,7 @@ export default function Footer(props: {
   right?: React.ReactElement;
 
 }) {
-  const { getPrefixCls } = useProviderContext();
+  const { getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
   const prefixCls = getPrefixCls('bubble-footer');
   const { left, right } = props;
   if ((left && !left.type) || (right && !right.type)) return null;
@@ -32,7 +32,7 @@ interface IAction {
 export function FooterActions(props: {
   data: (IAction)[]
 }) {
-  const { getPrefixCls } = useProviderContext();
+  const { getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
   const prefixCls = getPrefixCls('bubble-footer-actions');
 
   return <div className={prefixCls}>
@@ -56,7 +56,7 @@ export function FooterActions(props: {
 export function FooterCount(props: {
   data: [string | number, string | number][]
 }) {
-  const { getPrefixCls } = useProviderContext();
+  const { getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
   const prefixCls = getPrefixCls('bubble-footer-count');
 
   return <div className={prefixCls}>

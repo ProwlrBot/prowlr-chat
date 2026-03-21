@@ -1,7 +1,7 @@
 import { useProviderContext } from "@prowlrbot/chat";
 
 export default function () {
-  const { getPrefixCls } = useProviderContext();
+  const { getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
   const prefixCls = getPrefixCls('bubble-loading');
 
   return <div className={prefixCls} >

@@ -22,7 +22,7 @@ const Style = createGlobalStyle`
 }
 `
 function Image(image) {
-  const { getPrefixCls } = useProviderContext();
+  const { getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
   const prefixCls = getPrefixCls('bubble-image');
 
   return <>

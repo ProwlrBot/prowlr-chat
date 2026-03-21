@@ -133,7 +133,7 @@ const Conversations: React.FC<ConversationsProps & { groupable?: boolean | Group
 
   const [groupList, enableGroup] = useGroupable(groupable, items);
 
-  const { direction, getPrefixCls } = useProviderContext();
+  const { direction, getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
   const prefixCls = getPrefixCls('conversations');
   const mergedCls = classnames(
     prefixCls,

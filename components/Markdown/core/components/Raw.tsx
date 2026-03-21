@@ -8,7 +8,7 @@ interface RawProps {
 }
 
 export default function Raw(props: RawProps) {
-  const prefixCls = useProviderContext().getPrefixCls('markdown');
+  const prefixCls = useProviderContext() as { getPrefixCls: (s: string) => string }.getPrefixCls('markdown');
 
   return <div
     className={prefixCls}

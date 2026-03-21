@@ -38,7 +38,7 @@ export interface IDeviceActionProps {
 
 
 export default function (props: IDeviceActionProps) {
-  const { getPrefixCls } = useProviderContext();
+  const { getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
   const prefixCls = getPrefixCls('operate-card');
 
 

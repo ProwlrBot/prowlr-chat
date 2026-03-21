@@ -8,7 +8,7 @@ import { ChatAnyWhereLayoutContext } from "../Context/ChatAnywhereLayoutContext"
 
 
 export default function Header() {
-  const prefixCls = useProviderContext().getPrefixCls('chat-anywhere');
+  const prefixCls = useProviderContext() as { getPrefixCls: (s: string) => string }.getPrefixCls('chat-anywhere');
   const { narrowMode, rightHeader } = useChatAnywhereOptions(v => v.theme);
   const { toggleCollapsed, collapsed } = useContext(ChatAnyWhereLayoutContext);
 

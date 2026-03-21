@@ -8,7 +8,7 @@ import { IconButton } from "@prowlrbot/design";
 import { SparkOperateLeftLine, SparkOperateRightLine } from "@agentscope-ai/icons";
 
 export default function () {
-  const { getPrefixCls } = useProviderContext();
+  const { getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
   const prefixCls = getPrefixCls('chat-anywhere-header');
   const uiConfig = useChatAnywhere(v => v.uiConfig)
   const {

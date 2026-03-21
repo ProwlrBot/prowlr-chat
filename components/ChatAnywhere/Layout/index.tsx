@@ -18,7 +18,7 @@ function Left(props: IProps) {
     sessionListShow,
     setSessionListShow,
   } = useChatAnywhere(v => ({ sessionListShow: v.sessionListShow, setSessionListShow: v.setSessionListShow }))
-  const { getPrefixCls } = useProviderContext();
+  const { getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
   const prefixCls = getPrefixCls('chat-anywhere-layout');
   const isMobile = isMobileHook();
 
@@ -41,7 +41,7 @@ function Left(props: IProps) {
 }
 
 export default function (props: IProps) {
-  const { getPrefixCls } = useProviderContext();
+  const { getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
   const prefixCls = getPrefixCls('chat-anywhere-layout');
   const uiConfig = useChatAnywhere(state => state.uiConfig);
 

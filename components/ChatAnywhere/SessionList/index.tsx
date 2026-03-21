@@ -12,7 +12,7 @@ import { SparkOperateLeftLine, SparkOperateRightLine, SparkPlusLine, SparkDelete
 
 
 export default function () {
-  const { getPrefixCls } = useProviderContext();
+  const { getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
   const prefixCls = getPrefixCls('chat-anywhere-session-list');
   const sessionListShow = useChatAnywhere(v => v.sessionListShow);
 
@@ -26,7 +26,7 @@ export default function () {
 }
 
 export function InnerSession() {
-  const { getPrefixCls } = useProviderContext();
+  const { getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
   const prefixCls = getPrefixCls('chat-anywhere-session-list');
 
   const {
@@ -76,7 +76,7 @@ export function InnerSession() {
 }
 
 export function InnerAdder() {
-  const { getPrefixCls } = useProviderContext();
+  const { getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
   const prefixCls = getPrefixCls('chat-anywhere-session-list');
   const {
     currentSessionKey,

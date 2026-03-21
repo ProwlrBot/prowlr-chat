@@ -44,7 +44,7 @@ export interface IMermaidProps {
 
 export default function Mermaid(props: IMermaidProps) {
   const { content, width, height } = props;
-  const { theme, getPrefixCls } = useProviderContext();
+  const { theme, getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
   const prefixCls = getPrefixCls('mermaid');
 
   const mermaidConfig: MermaidConfig = useMemo(

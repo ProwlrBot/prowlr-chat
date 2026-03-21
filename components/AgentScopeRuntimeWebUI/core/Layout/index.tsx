@@ -18,7 +18,7 @@ interface IProps {
 
 function Layout(props: IProps, ref: React.Ref<any>) {
   const { className } = props;
-  const prefixCls = useProviderContext().getPrefixCls('chat-anywhere-layout');
+  const prefixCls = useProviderContext() as { getPrefixCls: (s: string) => string }.getPrefixCls('chat-anywhere-layout');
   const narrowMode = useChatAnywhereOptions(v => v.theme.narrowMode);
   const background = useChatAnywhereOptions(v => v.theme.background);
   const rightHeader = useChatAnywhereOptions(v => v.theme.rightHeader);

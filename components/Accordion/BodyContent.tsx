@@ -9,7 +9,7 @@ interface IBodyContentProps {
 }
 
 export default function (props: IBodyContentProps) {
-  const { getPrefixCls } = useProviderContext();
+  const { getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
   const prefixCls = getPrefixCls('accordion-content-body');
 
   return <div className={prefixCls}>

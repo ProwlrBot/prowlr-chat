@@ -34,7 +34,7 @@ export interface IThinkingProps {
   loading?: boolean;
 }
 export default function (props: IThinkingProps) {
-  const { getPrefixCls } = useProviderContext();
+  const { getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
   const { defaultOpen = true, loading = false } = props;
   const prefixCls = getPrefixCls('operate-card');
 

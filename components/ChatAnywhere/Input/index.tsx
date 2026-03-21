@@ -37,7 +37,7 @@ export default forwardRef(function (_, ref) {
   }, [attachedFiles]);
 
   const uiConfig = useChatAnywhere(v => v.uiConfig);
-  const { getPrefixCls } = useProviderContext();
+  const { getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
   const prefixCls = getPrefixCls('chat-anywhere-sender');
   const onStop = useChatAnywhere(v => v.onStop);
   const onInput = useChatAnywhere(v => {

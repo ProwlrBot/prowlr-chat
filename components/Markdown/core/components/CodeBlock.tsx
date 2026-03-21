@@ -27,7 +27,7 @@ const Code: React.FC<ComponentProps> = (props) => {
 function CodeHeader({ lang, content }: { lang: string, content: string }) {
   const [copied, setCopied] = useState(false);
   const timer = useRef<ReturnType<typeof setTimeout>>();
-  const { getPrefixCls } = useProviderContext();
+  const { getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
   const prefixCls = getPrefixCls('code-header');
 
   const handleDownload = useCallback(() => {

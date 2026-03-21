@@ -99,7 +99,7 @@ const Style = createGlobalStyle`
 `
 
 export default function (props: IProps) {
-  const { getPrefixCls } = useProviderContext();
+  const { getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
   const prefixCls = getPrefixCls('sender-mode-select');
 
   const { value, onChange } = props;

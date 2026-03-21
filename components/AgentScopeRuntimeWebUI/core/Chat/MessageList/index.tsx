@@ -10,7 +10,7 @@ import { ChatAnywhereInputContext } from "../../Context/ChatAnywhereInputContext
 export default function MessageList(props: { onSubmit: (data: { query: string; fileList?: any[] }) => void }) {
   const loading = useContextSelector(ChatAnywhereInputContext, v => v.loading);
   const messages = useContextSelector(ChatAnywhereMessagesContext, v => v.messages);
-  const prefixCls = useProviderContext().getPrefixCls('chat-anywhere-message-list');
+  const prefixCls = useProviderContext() as { getPrefixCls: (s: string) => string }.getPrefixCls('chat-anywhere-message-list');
   const currentSessionId = useContextSelector(ChatAnywhereSessionsContext, v => v.currentSessionId);
 
   if (messages.length === 0) return <div className={cls(prefixCls, `${prefixCls}-welcome`)}>

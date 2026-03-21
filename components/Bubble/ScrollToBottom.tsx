@@ -9,7 +9,7 @@ import { SparkDownArrowLine } from '@agentscope-ai/icons';
 const ScrollToBottomButton: React.ForwardRefRenderFunction<{
   scrollToBottom(options?: ScrollToBottomOptions): void
 }> = (_, ref) => {
-  const { getPrefixCls } = useProviderContext();
+  const { getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
   const { isAtBottom, scrollToBottom } = useStickToBottomContext();
 
   React.useImperativeHandle(ref, () => ({

@@ -33,7 +33,7 @@ const Style = createGlobalStyle`
 `
 export default function Files(props) {
 
-  const { getPrefixCls } = useProviderContext();
+  const { getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
   const prefixCls = getPrefixCls('bubble-files');
 
 

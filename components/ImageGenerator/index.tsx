@@ -19,7 +19,7 @@ export interface IImageGeneratorProps {
 
 
 const ImageGenerator: React.FC<IImageGeneratorProps> = (props) => {
-  const { getPrefixCls } = useProviderContext();
+  const { getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
 
   const prefixCls = getPrefixCls('image-generator');
   const { block, skeletonText, width = 320, height = 320, src, loadingText = 'Painting...', doneText = 'Paint Completed' } = props;

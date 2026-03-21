@@ -125,7 +125,7 @@ function Attachments(props: AttachmentsProps, ref: React.Ref<AttachmentsRef>) {
     styles = {},
     ...uploadProps
   } = props;
-  const { direction, getPrefixCls } = useProviderContext();
+  const { direction, getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
   const prefixCls = getPrefixCls('attachment');
   const containerRef = React.useRef<HTMLDivElement>(null);
   const uploadRef = React.useRef<GetRef<typeof Upload>>(null);

@@ -2,7 +2,7 @@ import { useProviderContext } from '@prowlrbot/chat';
 // theme detection via provider context
 
 export default function (props: { children }) {
-  const { theme, getPrefixCls } = useProviderContext();
+  const { theme, getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
   const isDarkMode = theme?.algorithm === 'dark';
   const prefixCls = getPrefixCls('accordion-soft-light-title');
 

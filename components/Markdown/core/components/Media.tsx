@@ -35,7 +35,7 @@ function Image(props) {
 function Video(props) {
   const src = props.src;
   const [open, setOpen] = useState(false);
-  const { getPrefixCls } = useProviderContext();
+  const { getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
   const prefixCls = getPrefixCls('markdown-video');
 
 

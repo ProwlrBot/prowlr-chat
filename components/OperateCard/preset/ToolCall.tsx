@@ -10,7 +10,7 @@ function Block(props: {
   title: string;
   content: string | Record<string, any>
 }) {
-  const { getPrefixCls } = useProviderContext();
+  const { getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
   const prefixCls = getPrefixCls('operate-card');
   const contentString = typeof props.content === 'string' ? props.content : JSON.stringify(props.content);
   const [copied, setCopied] = useState(false);

@@ -9,7 +9,7 @@ export default function Link(props) {
 
 
 function Sup(props) {
-  const { getPrefixCls } = useProviderContext();
+  const { getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
   const prefixCls = getPrefixCls('markdown-footnote');
   const { href, ...rest } = props;
 

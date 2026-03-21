@@ -10,7 +10,7 @@ export default function UploadPopover({
 }: {
   uploadPropsList: any[];
 }) {
-  const { getPrefixCls } = useProviderContext();
+  const { getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
   const prefixCls = getPrefixCls('chat-anywhere-sender');
   const [visible, setVisible] = useState(false);
   const uploadRefs = useRef<Array<HTMLDivElement | null>>([]);

@@ -36,7 +36,7 @@ export interface IStatusCardProps {
 
 
 function StatusCard(props: IStatusCardProps) {
-  const { getPrefixCls } = useProviderContext();
+  const { getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
   const prefixCls = getPrefixCls('status-card');
 
   const icon = props.icon || {
@@ -112,7 +112,7 @@ export interface IStatusCardHITLProps {
 StatusCard.HITL = function (props: IStatusCardHITLProps) {
   const { title = '需要用户人工干预', description, waitButtonText = '我已完成，继续任务', doneButtonText = '用户已确认' } = props;
 
-  const { getPrefixCls } = useProviderContext();
+  const { getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
   const prefixCls = getPrefixCls('status-card');
 
   const button = props.actions !== undefined ? props.actions : (props.done ?
@@ -151,7 +151,7 @@ export interface IStatusCardStatisticProps {
 
 
 StatusCard.Statistic = function (props: IStatusCardStatisticProps) {
-  const { getPrefixCls } = useProviderContext();
+  const { getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
   const prefixCls = getPrefixCls('status-card');
 
   return <div className={`${prefixCls}-statistic`}>

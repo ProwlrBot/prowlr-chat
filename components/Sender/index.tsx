@@ -264,7 +264,7 @@ const ForwardSender = React.forwardRef<SenderRef, SenderProps>((props, ref) => {
     return zoom ? { maxRows: 5, minRows: 5 } : { maxRows: 5, minRows: initialRows };
   }, [zoomable, zoom]);
 
-  const { direction, getPrefixCls } = useProviderContext();
+  const { direction, getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
   const prefixCls = getPrefixCls('sender');
 
   const containerRef = React.useRef<HTMLDivElement>(null);

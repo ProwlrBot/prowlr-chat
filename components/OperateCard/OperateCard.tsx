@@ -33,7 +33,7 @@ export interface IOperateCardProps {
 function LineBody(props: {
   children?: React.ReactNode;
 }) {
-  const { getPrefixCls } = useProviderContext();
+  const { getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
   const prefixCls = getPrefixCls('operate-card');
   return <>
     <div className={`${prefixCls}-line-body`}>
@@ -44,7 +44,7 @@ function LineBody(props: {
 
 
 function OperateCard(props: IOperateCardProps) {
-  const { getPrefixCls } = useProviderContext();
+  const { getPrefixCls } = useProviderContext() as { getPrefixCls: (s: string) => string };
   const prefixCls = getPrefixCls('operate-card');
   const [open, setOpen] = useState(props.body?.defaultOpen || false);
 
