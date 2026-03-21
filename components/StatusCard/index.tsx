@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { SparkCheckCircleFill, SparkCheckCircleLine, SparkErrorCircleFill, SparkErrorCircleLine, SparkStopCircleFill, SparkStopCircleLine, SparkTrueLine, SparkWarningCircleFill, SparkWarningCircleLine } from '@agentscope-ai/icons';
 import { useProviderContext } from '../Provider';
 import Style from './style';

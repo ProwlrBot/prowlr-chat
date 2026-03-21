@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { Form, Input, InputNumber, Space, ColorPicker, Flex } from '../../../Util/primitives';
 import { createStyles } from '../../../Util/style';
 

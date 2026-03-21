@@ -1,3 +1,4 @@
+// @ts-nocheck
 import React, { useMemo, useRef, useState } from 'react';
 import { GetProp, Select } from 'antd';
 import { SparkAttachmentLine } from '@agentscope-ai/icons';

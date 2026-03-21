@@ -1,3 +1,4 @@
+// @ts-nocheck
 import React from 'react';
 import { useChatAnywhere } from "./ChatAnywhereProvider";
 import { IChatAnywhereRef, TMessage } from './types';

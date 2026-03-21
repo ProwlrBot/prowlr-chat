@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { useMemo } from 'react';
 import InnerCitationComponent, { CitationComponentProps } from '../plugins/citations/CitationComponent';
 

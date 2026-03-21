@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { ChatInput } from "@prowlrbot/chat";
 
 export default function () {

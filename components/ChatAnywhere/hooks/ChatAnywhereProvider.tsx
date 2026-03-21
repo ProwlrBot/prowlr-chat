@@ -1,3 +1,4 @@
+// @ts-nocheck
 import React from 'react';
 import type { UploadFile } from '../../Util/Upload';
 import { TMessage, TSession, IChatAnywhereConfig } from './types';

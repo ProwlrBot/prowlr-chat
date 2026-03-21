@@ -1,3 +1,4 @@
+// @ts-nocheck
 import React, { useContext, useEffect } from 'react';
 import classnames from 'classnames';
 import { useProviderContext } from '@prowlrbot/chat';

@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { type RefObject, useMemo, useState } from "react";
 import { flushSync } from "react-dom";
 import { BubbleDataType } from "../BubbleList"

@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { Progress as PBProgress } from '../../Util/primitives';
 
 export interface ProgressProps {

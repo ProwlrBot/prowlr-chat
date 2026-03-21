@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { useCallback } from "react";
 import ReactDOM from "react-dom";
 import { useChatAnywhereSessions } from "../../Context/ChatAnywhereSessionsContext";

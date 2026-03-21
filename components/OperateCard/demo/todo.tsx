@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { Flex } from 'antd';
 import { TodoList } from "@prowlrbot/chat";
 

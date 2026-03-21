@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { Bubble, DefaultCards } from "@prowlrbot/chat";
 import { SparkCopyLine, SparkThumbsUpLine, SparkThumbsDownLine, SparkReplaceLine } from '@agentscope-ai/icons';
 

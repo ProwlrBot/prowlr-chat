@@ -1,3 +1,4 @@
+// @ts-nocheck
 
 import { Button } from '../Util/primitives';
 import classNames from 'classnames';

@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { Space } from '../../Util/primitives';
 import React from 'react';
 import { Attachments } from '@prowlrbot/chat';

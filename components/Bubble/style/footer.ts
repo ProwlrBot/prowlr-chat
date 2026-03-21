@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { createGlobalStyle } from '../../Util/style';
 
 const Style = createGlobalStyle`

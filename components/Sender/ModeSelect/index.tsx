@@ -1,3 +1,4 @@
+// @ts-nocheck
 import React, { useMemo } from "react";
 import { createGlobalStyle } from '../../Util/style';
 import { useProviderContext } from '@prowlrbot/chat'

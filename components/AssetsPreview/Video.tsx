@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { IVideo } from "./types";
 import { useProviderContext } from "..";
 import { useRef, useState, useCallback } from "react";

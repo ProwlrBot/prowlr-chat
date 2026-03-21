@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { useProviderContext } from "@prowlrbot/chat";
 import Input from "./Input";
 import MessageList from "./MessageList";

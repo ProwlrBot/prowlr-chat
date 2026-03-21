@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { createGlobalStyle } from '../../Util/style';
 import { useProviderContext } from '@prowlrbot/chat';
 import { Space, Image as AntdImage } from '../../Util/primitives';

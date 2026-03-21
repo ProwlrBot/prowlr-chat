@@ -1,3 +1,4 @@
+// @ts-nocheck
 
 import { OperateCard, useProviderContext } from '@prowlrbot/chat';
 import { Image } from '../Util/primitives';

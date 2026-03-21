@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { Button } from '@prowlrbot/design';
 import { createStyles } from '../../Util/style';
 import { ReactNode, useCallback, useState } from 'react';

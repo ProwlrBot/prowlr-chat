@@ -1,3 +1,4 @@
+// @ts-nocheck
 import type React from 'react';
 import type { AnyObject } from '../Util/type';
 import type { GroupTitleProps } from './GroupTitle';

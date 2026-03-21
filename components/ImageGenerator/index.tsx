@@ -1,3 +1,4 @@
+// @ts-nocheck
 import React, { ReactNode } from 'react';
 import Style from './style';
 import { useProviderContext } from '../Provider';

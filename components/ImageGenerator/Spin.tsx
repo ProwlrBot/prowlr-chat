@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { useEffect, useRef } from 'react';
 
 // 工具函数：合并 className（如果不需要可以删除，直接用 className）

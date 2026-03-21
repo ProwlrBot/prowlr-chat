@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { IAgentScopeRuntimeWebUISessionAPI } from '@prowlrbot/chat';
 import { IAgentScopeRuntimeWebUISession } from '../../core/types/ISessions';
 

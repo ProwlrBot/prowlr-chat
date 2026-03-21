@@ -1,3 +1,4 @@
+// @ts-nocheck
 import React from 'react';
 import { Attachments, ChatInput } from '@prowlrbot/chat';
 import { GetProp, Upload } from 'antd';

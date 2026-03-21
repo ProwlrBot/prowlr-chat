@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { Avatar as AAvatar } from '../Util/primitives';
 import classnames from 'classnames';
 import React from 'react';

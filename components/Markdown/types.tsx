@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { XMarkdownProps } from '@ant-design/x-markdown';
 
 

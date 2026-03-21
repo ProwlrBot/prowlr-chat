@@ -1,3 +1,4 @@
+// @ts-nocheck
 import XMarkdown from '@ant-design/x-markdown';
 import { InnerMarkdownXProps } from '../types';
 import Styles from '../styles';

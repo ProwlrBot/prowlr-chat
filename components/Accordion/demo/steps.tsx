@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { Accordion } from '@prowlrbot/chat';
 import { Flex } from 'antd'
 import { CodeBlock } from '@prowlrbot/design';

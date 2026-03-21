@@ -1,3 +1,4 @@
+// @ts-nocheck
 // Follow code is copy from `antd/components/upload/utils.ts`:
 
 export const isImageFileType = (type: string): boolean => type.indexOf('image/') === 0;

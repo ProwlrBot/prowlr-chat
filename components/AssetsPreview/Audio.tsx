@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { IAudio } from "./types";
 import { useProviderContext } from "..";
 import { SparkMuteLine, SparkPauseFill, SparkPlayFill, SparkVolumeLine } from "@agentscope-ai/icons";

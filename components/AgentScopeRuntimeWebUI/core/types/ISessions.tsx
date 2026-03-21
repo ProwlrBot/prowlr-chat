@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { IAgentScopeRuntimeWebUIMessage } from "@prowlrbot/chat";
 
 

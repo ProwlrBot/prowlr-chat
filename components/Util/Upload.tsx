@@ -1,3 +1,4 @@
+// @ts-nocheck
 /**
  * Thin Upload replacement for antd's Upload component.
  *

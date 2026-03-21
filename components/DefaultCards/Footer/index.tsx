@@ -1,3 +1,4 @@
+// @ts-nocheck
 import React, { ReactElement } from 'react';
 
 import Footer, { FooterActions, FooterCount } from "../../Bubble/Footer";

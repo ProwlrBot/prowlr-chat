@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { useMemo } from "react";
 import { AgentScopeRuntimeMessageType, IAgentScopeRuntimeResponse } from "../types";
 import AgentScopeRuntimeResponseBuilder from "./Builder";

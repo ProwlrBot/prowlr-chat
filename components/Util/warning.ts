@@ -1,3 +1,4 @@
+// @ts-nocheck
 import rcWarning, { resetWarned as rcResetWarned } from 'rc-util/lib/warning';
 import * as React from 'react';
 

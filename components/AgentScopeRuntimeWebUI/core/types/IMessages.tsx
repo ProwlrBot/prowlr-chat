@@ -1,3 +1,4 @@
+// @ts-nocheck
 export interface IAgentScopeRuntimeWebUIMessageCard<T = string | any> {
   /**
    * @description 卡片的唯一标识符

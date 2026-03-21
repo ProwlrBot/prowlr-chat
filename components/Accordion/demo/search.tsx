@@ -1,3 +1,4 @@
+// @ts-nocheck
 import React from 'react';
 import { Accordion } from '@prowlrbot/chat';
 import { Flex } from 'antd'

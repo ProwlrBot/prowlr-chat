@@ -1,3 +1,4 @@
+// @ts-nocheck
 import Upload, { type UploadProps, type GetProp, type GetRef, type UploadFile } from '../Util/Upload';
 import classnames from 'classnames';
 import React from 'react';

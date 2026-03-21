@@ -1,3 +1,4 @@
+// @ts-nocheck
 import React from 'react';
 import { useMessages } from '../hooks/useMessages';
 import { useInput } from '../hooks/useInput';

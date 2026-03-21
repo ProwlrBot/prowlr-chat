@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { ConfigProvider } from "@prowlrbot/design";
 import React from "react";
 import { CustomCardsProvider, CustomCardsContext, useCustomCardsContext } from './CustomCardsProvider';

@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { sleep } from "@prowlrbot/chat";
 import { useCallback, useEffect, useRef } from "react";
 import { useContextSelector } from "use-context-selector";

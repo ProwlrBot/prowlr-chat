@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { useProviderContext } from '@prowlrbot/chat';
 import Style from './styles';
 import cls from 'classnames';

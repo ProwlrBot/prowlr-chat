@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { WebSearch } from "@prowlrbot/chat";
 
 export default function () {

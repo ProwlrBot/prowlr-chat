@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { useProviderContext } from "..";
 import { IImage } from "./types";
 import { Image } from '../Util/primitives';

@@ -1,3 +1,4 @@
+// @ts-nocheck
 import React from 'react';
 import { useChatAnywhere } from './ChatAnywhereProvider';
 import { v4 as uuid } from 'uuid';

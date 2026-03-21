@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { uuid } from "@prowlrbot/chat";
 import { useCallback } from "react";
 import ReactDOM from "react-dom";

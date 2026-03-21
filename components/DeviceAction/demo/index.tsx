@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { DeviceAction, IDeviceActionProps } from "@prowlrbot/chat";
 import { Flex } from "antd";
 

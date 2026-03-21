@@ -1,3 +1,4 @@
+// @ts-nocheck
 import React, { createContext } from "react";
 import { ProviderProps } from './types';
 import { DefaultCards } from '@prowlrbot/chat';

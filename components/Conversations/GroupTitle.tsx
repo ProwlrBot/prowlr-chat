@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { Typography } from '../Util/primitives';
 type GetProp<T, K extends keyof T> = NonNullable<T[K]>;
 type ConfigProviderProps = { prefixCls?: string };

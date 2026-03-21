@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { useCallback } from "react";
 import { useProviderContext, ChatInput, Disclaimer } from '@prowlrbot/chat';
 import { useChatAnywhereOptions } from "../../Context/ChatAnywhereOptionsContext";

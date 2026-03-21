@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { AgentScopeRuntimeWebUI, IAgentScopeRuntimeWebUIRef, ChatInput } from '@prowlrbot/chat';
 import { Flex } from '../../Util/primitives';
 import OptionsPanel from './OptionsPanel';

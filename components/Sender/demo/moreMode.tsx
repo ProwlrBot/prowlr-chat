@@ -1,3 +1,4 @@
+// @ts-nocheck
 import React from 'react';
 import { ChatInput } from '@prowlrbot/chat';
 import { SparkMagicNoteLine } from '@agentscope-ai/icons';

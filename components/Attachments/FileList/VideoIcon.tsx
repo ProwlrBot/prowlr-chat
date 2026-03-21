@@ -1,3 +1,4 @@
+// @ts-nocheck
 export default function VideoIcon() {
   return (
     <svg

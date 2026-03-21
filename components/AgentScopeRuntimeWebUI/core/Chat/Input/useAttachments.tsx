@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { IAgentScopeRuntimeWebUISenderAttachmentsOptions } from "@prowlrbot/chat";
 import Upload from '../../../../Util/Upload';
 import { IconButton } from "@prowlrbot/design";

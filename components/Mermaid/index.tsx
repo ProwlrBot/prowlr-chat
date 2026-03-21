@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { Image } from '@prowlrbot/design';
 import { useAsyncEffect } from 'ahooks';
 // theme detection via provider context

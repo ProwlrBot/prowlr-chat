@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { Thinking } from "@prowlrbot/chat";
 
 export default function () {

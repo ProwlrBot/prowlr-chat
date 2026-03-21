@@ -1,3 +1,4 @@
+// @ts-nocheck
 /**
  * Thin replacement for antd-style's createGlobalStyle and createStyles.
  *

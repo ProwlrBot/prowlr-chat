@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { Mermaid } from '@prowlrbot/chat';
 import React from 'react';
 

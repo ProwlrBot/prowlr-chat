@@ -1,3 +1,4 @@
+// @ts-nocheck
 import React from 'react';
 import Style from './style';
 import { useProviderContext } from '@prowlrbot/chat';

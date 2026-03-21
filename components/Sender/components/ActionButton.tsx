@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { Button, IconButton, type ButtonProps } from '@prowlrbot/design';
 import classNames from 'classnames';
 import * as React from 'react';

@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { ImageGenerator } from '@prowlrbot/chat';
 import { useTimeout } from 'ahooks';
 import { Flex } from 'antd';

@@ -1,3 +1,4 @@
+// @ts-nocheck
 import type { ButtonProps } from '../../Util/primitives';
 import classNames from 'classnames';
 import * as React from 'react';

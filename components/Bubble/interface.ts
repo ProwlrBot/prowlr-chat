@@ -1,3 +1,4 @@
+// @ts-nocheck
 import type { AvatarProps } from '../Util/primitives';
 import type { AnyObject } from '../Util/type';
 

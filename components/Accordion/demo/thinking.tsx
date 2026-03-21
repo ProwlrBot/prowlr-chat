@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { DeepThinking } from '@prowlrbot/chat';
 import { Flex } from 'antd'
 

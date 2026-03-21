@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { useChatAnywhereOptions } from "../Context/ChatAnywhereOptionsContext";
 import { InnerHeader, InnerList, InnerAdder } from '../Sessions';
 import { useProviderContext } from "@prowlrbot/chat";

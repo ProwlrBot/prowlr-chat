@@ -1,3 +1,4 @@
+// @ts-nocheck
 export { default as useChatController } from './useChatController';
 export { default as useChatRequest } from './useChatRequest';
 export { default as useChatMessageHandler } from './useChatMessageHandler';

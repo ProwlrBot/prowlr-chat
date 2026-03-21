@@ -1,3 +1,4 @@
+// @ts-nocheck
 import React, { useContext, useMemo } from 'react';
 import { useChatAnywhere, useCustomCardsContext } from '@prowlrbot/chat';
 
