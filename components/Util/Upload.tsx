@@ -82,7 +82,7 @@ const InternalUpload = React.forwardRef<UploadRef, UploadProps>((props, ref) => 
     onChange,
     beforeUpload,
     customRequest,
-    showUploadList = true,
+    showUploadList: _showUploadList = true,
     multiple = false,
     accept,
     maxCount: _maxCount,

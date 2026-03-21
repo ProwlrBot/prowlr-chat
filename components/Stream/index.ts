@@ -191,7 +191,7 @@ function Stream<Output = SSEOutput>(
       yield config?.openaiCompatible
         ? {
             ...value,
-            data: value.data.slice(1),
+            data: (value as any).data.slice(1),
           }
         : value;
     }
