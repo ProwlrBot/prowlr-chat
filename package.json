@@ -1,7 +1,7 @@
 {
   "name": "@prowlrbot/chat",
   "version": "1.0.0",
-  "description": "ProwlrBot chat UI components — forked from @agentscope-ai/chat for full ownership",
+  "description": "ProwlrBot chat UI components \u2014 forked from @agentscope-ai/chat for full ownership",
   "license": "Apache-2.0",
   "sideEffects": [
     "*.less",
@@ -9,14 +9,13 @@
     "*.scss"
   ],
   "module": "lib/index.js",
-  "types": "lib/index.d.ts",
+  "types": "components/index.ts",
   "bin": {
     "prowlr-webui": "./bin/cli.js"
   },
   "files": [
-    "lib",
-    "bin",
-    "components"
+    "components",
+    "bin"
   ],
   "dependencies": {
     "@agentscope-ai/icons": "^1.0.32",
@@ -53,5 +52,6 @@
     "type": "git",
     "url": "https://github.com/ProwlrBot/prowlr-chat.git"
   },
-  "authors": []
+  "authors": [],
+  "main": "components/index.ts"
 }
