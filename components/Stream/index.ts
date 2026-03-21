@@ -1,4 +1,3 @@
-// @ts-nocheck
 /**
  * @description default separator for {@link splitStream}
  */

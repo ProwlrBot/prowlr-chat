@@ -1,4 +1,3 @@
-// @ts-nocheck
 import Interrupted from '../../Bubble/Interrupted';
 
 interface IProps {

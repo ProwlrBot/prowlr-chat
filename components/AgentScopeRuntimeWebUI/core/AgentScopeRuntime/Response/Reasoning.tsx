@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { AgentScopeRuntimeRunStatus, IAgentScopeRuntimeMessage, ITextContent } from "../types";
 import { Thinking } from "@prowlrbot/chat";
 

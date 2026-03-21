@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { memo, useCallback, useMemo } from 'react';
 import MarkdownX from './core';
 import type { MarkdownProps } from './types';

@@ -1,4 +1,3 @@
-// @ts-nocheck
 import React, { memo } from 'react';
 
 const StopLoadingIcon = memo((props: { className?: string }) => {

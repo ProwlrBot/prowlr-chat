@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { ChatInput } from '@prowlrbot/chat';
 import { Flex } from "antd";
 import EyeFollower from './EyeFollower';

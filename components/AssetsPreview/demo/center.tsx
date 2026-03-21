@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { AssetsPreview } from '@prowlrbot/chat';
 import { Flex, Space } from 'antd';
 import React from 'react';

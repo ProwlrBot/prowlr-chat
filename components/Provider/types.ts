@@ -1,4 +1,3 @@
-// @ts-nocheck
 export interface ProviderProps {
   /**
    * @description 提供者组件的子元素，用于包装应用内容

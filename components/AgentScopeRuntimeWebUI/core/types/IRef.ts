@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { useChatAnywhereMessages } from '../Context/ChatAnywhereMessagesContext';
 import { IAgentScopeRuntimeWebUIInputData } from './IChatAnywhere';
 

@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { useState } from 'react';
 import { useProviderContext } from '../Provider';
 import Style from './style';

@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { Flex } from '../Util/primitives';
 import classnames from 'classnames';
 import { useMergedState } from 'rc-util';

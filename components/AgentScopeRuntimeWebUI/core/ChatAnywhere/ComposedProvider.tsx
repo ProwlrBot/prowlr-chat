@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { CustomCardsProvider } from "@prowlrbot/chat";
 import { ChatAnywhereInputContextProvider } from "../Context/ChatAnywhereInputContext";
 import { ChatAnywhereOptionsContextProvider } from "../Context/ChatAnywhereOptionsContext";

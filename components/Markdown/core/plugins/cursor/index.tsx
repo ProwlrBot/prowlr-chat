@@ -1,4 +1,3 @@
-// @ts-nocheck
 import Underline from './Underline';
 import Dot from './Dot';
 

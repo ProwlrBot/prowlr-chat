@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { Bubble, useProviderContext } from "@prowlrbot/chat";
 import { ChatAnywhereMessagesContext } from "../../Context/ChatAnywhereMessagesContext";
 import { useContextSelector } from "use-context-selector";

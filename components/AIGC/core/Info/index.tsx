@@ -1,4 +1,3 @@
-// @ts-nocheck
 import React from 'react';
 import cls from 'classnames';
 import { useProviderContext } from '@prowlrbot/chat';

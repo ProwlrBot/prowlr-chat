@@ -1,4 +1,3 @@
-// @ts-nocheck
 /**
  * Plain-React replacements for antd layout & feedback primitives.
  *

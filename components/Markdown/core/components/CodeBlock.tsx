@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { Bubble, CodeHighlighter, Mermaid } from '@ant-design/x';
 import { type ComponentProps } from '@ant-design/x-markdown';
 import { useProviderContext } from "@prowlrbot/chat";

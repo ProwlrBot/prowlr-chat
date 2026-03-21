@@ -1,4 +1,3 @@
-// @ts-nocheck
 import Bubble from './Bubble';
 import type { BubbleProps } from './interface';
 import ScrollToBottom from './ScrollToBottom';

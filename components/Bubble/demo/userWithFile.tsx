@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { Bubble, DefaultCards } from '@prowlrbot/chat';
 
 export default function () {

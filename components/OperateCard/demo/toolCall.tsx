@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { ToolCall } from "@prowlrbot/chat";
 export default function () {
   return <ToolCall

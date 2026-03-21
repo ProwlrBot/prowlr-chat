@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { OperateCard, useProviderContext, Markdown } from '@prowlrbot/chat';
 import { Empty, IconButton, Tag } from '@prowlrbot/design';
 import { SparkBookLine, SparkDownLine, SparkUpLine, SparkWarningCircleFill } from '@agentscope-ai/icons';

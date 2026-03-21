@@ -1,4 +1,3 @@
-// @ts-nocheck
 import React, { useContext, useState } from "react";
 import { useProviderContext } from "@prowlrbot/chat";
 import { isMobileHook } from "../Layout";

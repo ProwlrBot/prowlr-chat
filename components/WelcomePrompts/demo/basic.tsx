@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { WelcomePrompts } from '@prowlrbot/chat';
 
 export default function () {

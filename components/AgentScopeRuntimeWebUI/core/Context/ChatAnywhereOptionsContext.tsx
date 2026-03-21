@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { useResponsive } from "ahooks";
 import { IAgentScopeRuntimeWebUIOptions } from "@prowlrbot/chat";
 import { createContext, useContextSelector } from 'use-context-selector';

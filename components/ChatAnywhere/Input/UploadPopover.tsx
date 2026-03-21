@@ -1,4 +1,3 @@
-// @ts-nocheck
 import React, { useMemo, useRef, useState } from "react";
 import { IconButton, Popover } from "@prowlrbot/design";
 

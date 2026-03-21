@@ -1,4 +1,3 @@
-// @ts-nocheck
 export async function copy(text: string): Promise<void> {
   if (window.isSecureContext && navigator.clipboard) {
     await navigator.clipboard.writeText(text);

@@ -1,4 +1,3 @@
-// @ts-nocheck
 import React, { ReactElement } from 'react';
 import { useProviderContext } from '@prowlrbot/chat';
 import { IconButton } from '@prowlrbot/design';

@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { OperateCard } from '@prowlrbot/chat';
 import { SparkBookLine } from '@agentscope-ai/icons';
 import { Flex } from 'antd';

@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { CodeBlock } from "@prowlrbot/design";
 import { Accordion, Bubble, DefaultCards } from "@prowlrbot/chat";
 import { SparkCopyLine, SparkThumbsUpLine, SparkThumbsDownLine, SparkReplaceLine, SparkCheckCircleLine } from '@agentscope-ai/icons';

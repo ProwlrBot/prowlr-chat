@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { Attachments } from '@prowlrbot/chat';
 import { App, Flex } from 'antd';
 import React from 'react';

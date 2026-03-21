@@ -1,4 +1,3 @@
-// @ts-nocheck
 import Bubble from './Bubble';
 import List from './BubbleList';
 import Spin from './Spin';

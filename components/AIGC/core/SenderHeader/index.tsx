@@ -1,4 +1,3 @@
-// @ts-nocheck — AIGC module needs full type migration, suppressed for now
 import React, { useMemo, useContext } from 'react';
 import cls from 'classnames';
 import { IChatAnywhereConfigOnUpload } from '../../../ChatAnywhere/hooks/types';

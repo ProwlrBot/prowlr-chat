@@ -1,4 +1,3 @@
-// @ts-nocheck
 export { ConfigProvider } from './Util/primitives';
 
 export { default as version } from './Version';

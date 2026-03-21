@@ -1,4 +1,3 @@
-// @ts-nocheck
 import type { UploadProps } from '../../../Util/Upload';
 import {
   IAgentScopeRuntimeMessage,

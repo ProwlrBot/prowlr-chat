@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { createStyles } from '../../../Util/style';
 import { Sun, Cloud, CloudRain } from 'lucide-react';
 import { Typography } from '../../../Util/primitives';

@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { IAgentScopeRuntimeWebUIMessage, IAgentScopeRuntimeWebUIMessagesContext } from "@prowlrbot/chat";
 import { useGetState } from 'ahooks';
 import React from "react";

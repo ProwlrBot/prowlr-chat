@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { ImageGenerator } from '@prowlrbot/chat';
 import { Flex } from 'antd';
 import { createStyles } from '../../Util/style';

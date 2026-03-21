@@ -1,4 +1,3 @@
-// @ts-nocheck
 import React, { useContext, useEffect, useMemo } from 'react';
 import { Conversations } from '@prowlrbot/chat';
 import cls from 'classnames';

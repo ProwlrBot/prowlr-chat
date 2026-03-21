@@ -1,4 +1,3 @@
-// @ts-nocheck
 import Layout from '../Layout';
 import type { IAgentScopeRuntimeWebUIOptions } from '@prowlrbot/chat';
 import { forwardRef, useMemo, useState } from 'react';

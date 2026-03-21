@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { createGlobalStyle } from '../../../../Util/style';
 
 export default createGlobalStyle`

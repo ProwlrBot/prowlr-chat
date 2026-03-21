@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { createContext, useContextSelector } from 'use-context-selector';
 import { useMemo, useState, useCallback } from 'react';
 

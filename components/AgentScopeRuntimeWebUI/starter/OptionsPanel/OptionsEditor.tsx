@@ -1,4 +1,3 @@
-// @ts-nocheck
 import React, { useEffect } from 'react';
 import { Form, Input, ColorPicker, Flex, Divider, InputNumber, Select } from '../../../Util/primitives';
 import { createStyles } from '../../../Util/style';

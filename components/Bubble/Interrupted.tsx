@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { createGlobalStyle } from '../Util/style';
 import { useProviderContext } from '@prowlrbot/chat';
 import { SparkErrorCircleFill, SparkStopCircleLine } from '@agentscope-ai/icons';

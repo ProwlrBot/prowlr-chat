@@ -1,4 +1,3 @@
-// @ts-nocheck
 export { default as DeepThink, default as DeepThinking } from './DeepThinking';
 export { default as Files } from './Files';
 export { default as Images } from './Images';

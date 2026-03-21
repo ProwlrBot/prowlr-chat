@@ -1,4 +1,3 @@
-// @ts-nocheck
 export { default as Thinking, type IThinkingProps } from './Thinking'
 export { default as TodoList, type ITodoListProps } from './TodoList'
 export { default as ToolCall, type IToolCallProps } from './ToolCall'

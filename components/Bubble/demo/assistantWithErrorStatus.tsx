@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { Accordion, Bubble, DefaultCards } from "@prowlrbot/chat";
 import { Flex } from "antd";
 import { SparkCopyLine, SparkThumbsUpLine, SparkThumbsDownLine, SparkReplaceLine } from '@agentscope-ai/icons';

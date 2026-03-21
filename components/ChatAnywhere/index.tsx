@@ -1,4 +1,3 @@
-// @ts-nocheck
 import React, { forwardRef, useMemo, useRef, useState } from 'react';
 import Layout from './Layout';
 import SessionList from './SessionList';

@@ -1,4 +1,3 @@
-// @ts-nocheck
 import Upload, { type UploadProps } from '../Util/Upload';
 type GetRef<T> = T extends React.ForwardRefExoticComponent<infer P> ? P extends React.RefAttributes<infer R> ? R : never : never;
 import React from 'react';

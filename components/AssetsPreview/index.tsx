@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { useProviderContext } from '../Provider';
 import Style from './style';
 import cls from 'classnames';

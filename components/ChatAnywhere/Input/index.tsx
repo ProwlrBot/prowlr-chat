@@ -1,4 +1,3 @@
-// @ts-nocheck
 import React, { forwardRef, useEffect, useImperativeHandle, useMemo, useRef, useState } from 'react'
 import Upload from '../../Util/Upload';
 import type { UploadFile } from '../../Util/Upload';

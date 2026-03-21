@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { MarkdownProps } from '../../types'
 import { useProviderContext } from '@prowlrbot/chat';
 

@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { Welcome, ChatInput } from '@prowlrbot/chat';
 import { Flex } from 'antd';
 

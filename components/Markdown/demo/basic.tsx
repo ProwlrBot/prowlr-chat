@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { Markdown } from '@prowlrbot/chat';
 import { SparkEditLine } from '@agentscope-ai/icons';
 import { IconButton, Input, Modal } from '@prowlrbot/design';

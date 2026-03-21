@@ -1,5 +1,5 @@
-// @ts-nocheck
-import { ConfigProvider } from "@prowlrbot/design";
+import { ConfigContext } from "@prowlrbot/design";
+import type { ConfigContextValue } from "@prowlrbot/design";
 import React from "react";
 import { CustomCardsProvider, CustomCardsContext, useCustomCardsContext } from './CustomCardsProvider';
 import { GlobalProvider, GlobalContext, useGlobalContext } from './GlobalProvider';
@@ -16,9 +16,8 @@ const SparkChatProvider = (props: ProviderProps) => {
 };
 
 
-export function useProviderContext() {
-  const context = React.useContext(ConfigProvider.ConfigContext);
-  return context;
+export function useProviderContext(): ConfigContextValue {
+  return React.useContext(ConfigContext);
 }
 
 

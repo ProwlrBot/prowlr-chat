@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { OperateCard, useProviderContext } from '@prowlrbot/chat';
 import { SparkLoadingLine, SparkMemoryLine } from '@agentscope-ai/icons';
 

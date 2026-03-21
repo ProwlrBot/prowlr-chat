@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { useProviderContext } from '@prowlrbot/chat';
 // theme detection via provider context
 

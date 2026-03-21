@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { sleep, Stream } from "@prowlrbot/chat";
 import { useCallback, useRef, useEffect } from "react";
 import { useChatAnywhereOptions } from "../../Context/ChatAnywhereOptionsContext";

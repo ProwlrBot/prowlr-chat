@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { useProviderContext } from "@prowlrbot/chat";
 
 export default function Link(props) {

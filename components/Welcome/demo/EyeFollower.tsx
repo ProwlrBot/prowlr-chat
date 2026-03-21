@@ -1,4 +1,3 @@
-// @ts-nocheck
 
 import { createStyles } from "../../Util/style";
 import React, { useState, useEffect, useRef } from "react";

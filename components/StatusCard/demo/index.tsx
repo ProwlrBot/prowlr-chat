@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { StatusCard } from '@prowlrbot/chat';
 import { Flex } from 'antd';
 import { useState } from 'react';

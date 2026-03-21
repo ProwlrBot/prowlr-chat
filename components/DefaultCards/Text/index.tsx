@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { Markdown } from "@prowlrbot/chat";
 
 export default function (props) {

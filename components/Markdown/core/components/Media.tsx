@@ -1,4 +1,3 @@
-// @ts-nocheck
 import React, { useState } from "react";
 import { Modal, Image as ImageViewer } from '../../../Util/primitives';
 import { useProviderContext } from "@prowlrbot/chat";

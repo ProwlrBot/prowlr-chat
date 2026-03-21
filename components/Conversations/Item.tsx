@@ -1,4 +1,3 @@
-// @ts-nocheck
 import classnames from 'classnames';
 import React, { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 type DirectionType = 'ltr' | 'rtl';

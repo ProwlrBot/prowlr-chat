@@ -1,4 +1,3 @@
-// @ts-nocheck
 export interface IImage {
   /**
    * @description 图片地址

@@ -1,4 +1,3 @@
-// @ts-nocheck
 import React from "react";
 import { AgentScopeRuntimeRunStatus, IAgentScopeRuntimeMessage, IDataContent } from "../types";
 import { ToolCall } from '@prowlrbot/chat';

@@ -1,4 +1,3 @@
-// @ts-nocheck
 export default function Iframe() {
   return <iframe srcDoc={`<html>
     <body>

@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { createContext, useContextSelector } from 'use-context-selector';
 import { IAgentScopeRuntimeWebUIInputContext } from '@prowlrbot/chat';
 import { useGetState } from 'ahooks';

@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { SparkFileCodeLine } from "@agentscope-ai/icons";
 import { IconButton, Drawer, Input, Button, message } from "@prowlrbot/design";
 import { useState, useEffect } from "react";

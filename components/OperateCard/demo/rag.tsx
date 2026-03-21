@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { Rag } from '@prowlrbot/chat';
 import { Flex } from 'antd';
 

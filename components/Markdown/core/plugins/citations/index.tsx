@@ -1,4 +1,3 @@
-// @ts-nocheck
 export { default as CitationComponent } from './CitationComponent';
 
 export function citationsExtension(citationsData) {

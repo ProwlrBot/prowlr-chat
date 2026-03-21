@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { useChatAnywhereOptions } from "../../Context/ChatAnywhereOptionsContext";
 import WelcomePrompts from '../../../../WelcomePrompts';
 

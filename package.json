@@ -1,7 +1,7 @@
 {
   "name": "@prowlrbot/chat",
   "version": "1.0.0",
-  "description": "ProwlrBot chat UI components \u2014 forked from @agentscope-ai/chat for full ownership",
+  "description": "ProwlrBot chat UI components — forked from @agentscope-ai/chat for full ownership",
   "license": "Apache-2.0",
   "sideEffects": [
     "*.less",
@@ -19,9 +19,9 @@
   ],
   "dependencies": {
     "@agentscope-ai/icons": "^1.0.32",
-    "@prowlrbot/design": "github:ProwlrBot/prowlr-design",
     "@ant-design/x": "^2.1.3",
     "@ant-design/x-markdown": "^2.1.1",
+    "@prowlrbot/design": "github:ProwlrBot/prowlr-design#073fc64",
     "ahooks": "^3.8.4",
     "classnames": "^2.5.1",
     "commander": "^12.1.0",

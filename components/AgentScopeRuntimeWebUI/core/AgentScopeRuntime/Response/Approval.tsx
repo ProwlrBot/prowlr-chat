@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { StatusCard } from '@prowlrbot/chat';
 import { Flex } from '../../../../Util/primitives';
 import { Button, Popover } from '@prowlrbot/design';

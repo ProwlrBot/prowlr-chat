@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { IAgentScopeRuntimeError, IAgentScopeRuntimeMessage } from "../types";
 import { Bubble } from "@prowlrbot/chat";
 

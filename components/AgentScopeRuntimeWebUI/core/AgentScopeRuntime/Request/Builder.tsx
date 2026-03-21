@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { IAgentScopeRuntimeWebUIInputData } from "@prowlrbot/chat";
 import { IAgentScopeRuntimeWebUIMessage } from "@prowlrbot/chat";
 import { AgentScopeRuntimeContentType, AgentScopeRuntimeMessageType, AgentScopeRuntimeRunStatus, IAgentScopeRuntimeRequest, IContent, IFileContent, IImageContent, ITextContent } from "../types";

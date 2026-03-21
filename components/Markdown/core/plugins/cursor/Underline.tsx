@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { useProviderContext } from '@prowlrbot/chat';
 import classNames from 'classnames';
 import { createGlobalStyle } from '../../../../Util/style';

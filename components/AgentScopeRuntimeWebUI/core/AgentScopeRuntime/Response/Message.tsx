@@ -1,4 +1,3 @@
-// @ts-nocheck
 import React from "react";
 import { Markdown } from '@prowlrbot/chat';
 import { AgentScopeRuntimeContentType, AgentScopeRuntimeRunStatus, IAgentScopeRuntimeMessage } from "../types";

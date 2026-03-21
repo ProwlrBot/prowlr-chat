@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { createContext, useContextSelector } from 'use-context-selector';
 import { IAgentScopeRuntimeWebUISessionsContext } from '../types/ISessions';
 import { useGetState, useMount } from 'ahooks';

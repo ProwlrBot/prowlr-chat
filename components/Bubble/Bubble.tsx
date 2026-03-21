@@ -1,4 +1,3 @@
-// @ts-nocheck
 import classnames from 'classnames';
 import React from 'react';
 import type { BubbleProps } from './interface';

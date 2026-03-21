@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { useEvent, useMergedState } from 'rc-util';
 import React from 'react';
 
